@@ -1,0 +1,23 @@
+# Target dataset grid. Four receiver heights form the depth axis of one sample.
+grid:
+  width_cells: 256
+  height_cells: 256
+  cell_size_m: 5.0
+  extent_m: [1280.0, 1280.0]
+  receiver_heights_m: [5.0, 10.0, 15.0, 20.0]
+  ground_model: flat
+  ground_elevation_m: 0.0
+  receiver_height_reference: above_ground
+  axis_order: [height, row, column]
+  pixel_reference: cell_center
+
+sectors:
+  count_per_site: 3
+  relative_azimuth_deg: [0.0, 120.0, 240.0]
+  active_site_base_azimuth_deg: [0.0]
+  reserved_site_base_azimuth_deg: [0.0, 30.0, 60.0, 90.0]
+
+# Site positions, antenna heights, boresight azimuth, electrical downtilt,
+# frequency, EIRP, and pattern are specified per generation profile.
+# Geometry outside the output grid must be retained for RT boundary effects;
+# the required buffer width will be chosen from pilot convergence tests.

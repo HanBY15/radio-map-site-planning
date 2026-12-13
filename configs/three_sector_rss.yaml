@@ -1,0 +1,45 @@
+defaults:
+  - base.yaml
+
+experiment:
+  name: three_sector_rss
+  device: cuda:1
+  output_dir: outputs/three_sector_dataset/baseline
+
+data:
+  name: three_sector_rss
+  params:
+    root: ${env:THREE_SECTOR_DATA,/sdb/hby2024/three_sector_dataset/artifacts}
+    batch_size: 4
+    num_workers: 4
+    pin_memory: true
+    split_ratios: [0.8, 0.1, 0.1]
+    split_seed: 42
+    split_manifest_path: ${env:RADIOMAP_SPLIT,}
+    rss_range_dbm: [-160.0, -30.0]
+    building_height_scale_m: 50.0
+    los_mode: raytrace
+    min_samples_per_tx: 1000000
+    validity_mode: ray_hit  # ray_hit | geometry
+
+model:
+  params:
+    input_env_channels: 4
+    initializer:
+      name: sector_rss_physics
+      params:
+        rss_min_dbm: -160.0
+        rss_max_dbm: -30.0
+        nlos_penalty_db: 20.0
+
+sampler:
+  name: fixed_count
+  params:
+    count: 256
+    valid_only: true
+
+trainer:
+  observation:
+    train_mode: mixed
+    zero_probability: 0.25
+    exclude_observed_from_metrics: true

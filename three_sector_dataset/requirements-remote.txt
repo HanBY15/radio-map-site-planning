@@ -1,0 +1,2 @@
+-r requirements-local.txt
+sionna-rt==1.2.1

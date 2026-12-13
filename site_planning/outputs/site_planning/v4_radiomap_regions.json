@@ -1,0 +1,185 @@
+{
+  "train": [
+    {
+      "region": "amsterdam_east",
+      "existing": [
+        {
+          "site_id": "road_2",
+          "channel": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "region": "amsterdam_ne",
+      "existing": [
+        {
+          "site_id": "road_2",
+          "channel": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "region": "amsterdam_north",
+      "existing": [
+        {
+          "site_id": "road_2",
+          "channel": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "region": "amsterdam_nw",
+      "existing": [
+        {
+          "site_id": "road_2",
+          "channel": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "region": "amsterdam_outer_ne",
+      "existing": [
+        {
+          "site_id": "road_2",
+          "channel": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "region": "amsterdam_outer_nw",
+      "existing": [
+        {
+          "site_id": "road_2",
+          "channel": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "region": "amsterdam_outer_sw",
+      "existing": [
+        {
+          "site_id": "road_2",
+          "channel": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "region": "amsterdam_se",
+      "existing": [
+        {
+          "site_id": "road_2",
+          "channel": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "test": [
+    {
+      "region": "amsterdam_west",
+      "existing": [
+        {
+          "site_id": "road_2",
+          "channel": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "region": "barcelona_nw",
+      "existing": [
+        {
+          "site_id": "road_2",
+          "channel": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "region": "berlin_east",
+      "existing": [
+        {
+          "site_id": "road_2",
+          "channel": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "radio_map_split": {
+    "path": "/sdb/hby2024/site_planning/outputs/site_planning/v4_radiomap_split.json",
+    "sha256": "914b962faa4e7aa2a95f319e1c25877f9b979bb5ba3c4c9d57eac688004e4f20",
+    "evaluation_group": "val",
+    "heldout_test_regions": [
+      "amsterdam_outer_se",
+      "barcelona_north",
+      "barcelona_outer_ne",
+      "barcelona_west",
+      "berlin_west",
+      "boston_east",
+      "boston_ne",
+      "boston_outer_se",
+      "brussels_north",
+      "chicago_north",
+      "london_outer_se",
+      "london_west",
+      "lyon_outer_se",
+      "lyon_outer_sw",
+      "lyon_sw",
+      "milan_south",
+      "milan_sw",
+      "montreal_ne",
+      "montreal_nw",
+      "new_york_nw",
+      "paris_outer_ne",
+      "paris_west",
+      "prague_outer_sw",
+      "prague_west",
+      "rome_east",
+      "stockholm_south",
+      "toronto_east",
+      "toronto_se",
+      "zurich_ne"
+    ]
+  }
+}

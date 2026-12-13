@@ -1,0 +1,1186 @@
+{
+  "source": "sionna_rt",
+  "gpu": 1,
+  "rt_samples_per_tx": 1000000,
+  "budgets": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "candidate_limit": null,
+  "config": {
+    "channel_count": 3,
+    "evaluation": {
+      "bandwidth_hz": 20000000.0,
+      "noise_figure_db": 7.0,
+      "temperature_k": 290.0,
+      "rss_threshold_dbm": -100.0,
+      "sinr_threshold_db": 0.0,
+      "same_site_interference": true,
+      "min_site_spacing_m": 100.0,
+      "rss_weight": 0.05,
+      "rooftop_bonus": 0.001
+    }
+  },
+  "regions": {
+    "train": [
+      {
+        "region": "amsterdam_outer_nw",
+        "existing": [
+          {
+            "site_id": "road_2",
+            "channel": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "candidate_count": 47,
+        "legal_candidate_count": 47,
+        "receiver_heights_m": [
+          5.0,
+          10.0,
+          15.0,
+          20.0
+        ],
+        "baseline": {
+          "rss_coverage": 0.30228287988846997,
+          "sinr_coverage": 0.30228287988846997,
+          "joint_coverage": 0.30228287988846997,
+          "joint_by_height": [
+            0.2763960162354498,
+            0.2656214575957866,
+            0.31494751715785224,
+            0.3469955400674585
+          ]
+        },
+        "budgets": {
+          "2": {
+            "added": [
+              {
+                "site_id": "roof_24",
+                "channel": [
+                  2,
+                  1,
+                  0
+                ]
+              },
+              {
+                "site_id": "roof_19",
+                "channel": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ],
+            "metrics": {
+              "rss_coverage": 0.6999273184768333,
+              "sinr_coverage": 0.6998380604659268,
+              "joint_coverage": 0.6998380604659268,
+              "joint_by_height": [
+                0.687860961610671,
+                0.6856176208995308,
+                0.7022271565065267,
+                0.7213101651294019
+              ]
+            },
+            "planning_score": 0.7355010930564352,
+            "candidate_budget_ratio": 23.5,
+            "elapsed_seconds": 178.41220222704578
+          },
+          "3": {
+            "added": [
+              {
+                "site_id": "roof_24",
+                "channel": [
+                  2,
+                  1,
+                  0
+                ]
+              },
+              {
+                "site_id": "roof_19",
+                "channel": [
+                  0,
+                  2,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_12",
+                "channel": [
+                  2,
+                  0,
+                  1
+                ]
+              }
+            ],
+            "metrics": {
+              "rss_coverage": 0.7640570741224025,
+              "sinr_coverage": 0.7636022833049266,
+              "joint_coverage": 0.7636022833049266,
+              "joint_by_height": [
+                0.7326693725749638,
+                0.7405521354702569,
+                0.7721706365226753,
+                0.8042425308118996
+              ]
+            },
+            "planning_score": 0.8025551370110467,
+            "candidate_budget_ratio": 15.666666666666666,
+            "elapsed_seconds": 46.68103260395583
+          },
+          "4": {
+            "added": [
+              {
+                "site_id": "roof_24",
+                "channel": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "site_id": "roof_19",
+                "channel": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "site_id": "roof_12",
+                "channel": [
+                  2,
+                  0,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_16",
+                "channel": [
+                  0,
+                  2,
+                  1
+                ]
+              }
+            ],
+            "metrics": {
+              "rss_coverage": 0.815796967777858,
+              "sinr_coverage": 0.8139267999302937,
+              "joint_coverage": 0.8139267999302937,
+              "joint_by_height": [
+                0.7816081677901551,
+                0.7972131633560628,
+                0.8207677297806486,
+                0.8516393049538821
+              ]
+            },
+            "planning_score": 0.8555166483191866,
+            "candidate_budget_ratio": 11.75,
+            "elapsed_seconds": 52.11126250599045
+          },
+          "5": {
+            "added": [
+              {
+                "site_id": "roof_24",
+                "channel": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "site_id": "roof_19",
+                "channel": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "site_id": "roof_12",
+                "channel": [
+                  2,
+                  0,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_16",
+                "channel": [
+                  0,
+                  2,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_1",
+                "channel": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ],
+            "metrics": {
+              "rss_coverage": 0.8530175583258598,
+              "sinr_coverage": 0.8510623828488607,
+              "joint_coverage": 0.8510623828488607,
+              "joint_by_height": [
+                0.8206411929837109,
+                0.8354754887427844,
+                0.8577748620643251,
+                0.8861678149527631
+              ]
+            },
+            "planning_score": 0.894546594098487,
+            "candidate_budget_ratio": 9.4,
+            "elapsed_seconds": 60.71809821401257
+          },
+          "6": {
+            "added": [
+              {
+                "site_id": "roof_24",
+                "channel": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "site_id": "roof_19",
+                "channel": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "site_id": "roof_12",
+                "channel": [
+                  2,
+                  0,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_16",
+                "channel": [
+                  0,
+                  2,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_1",
+                "channel": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "site_id": "roof_22",
+                "channel": [
+                  2,
+                  1,
+                  0
+                ]
+              }
+            ],
+            "metrics": {
+              "rss_coverage": 0.8868293429335283,
+              "sinr_coverage": 0.8846148941867532,
+              "joint_coverage": 0.8846148941867532,
+              "joint_by_height": [
+                0.8327104976129598,
+                0.8568737901327148,
+                0.9030581348405329,
+                0.9389197052288313
+              ]
+            },
+            "planning_score": 0.9298135041905725,
+            "candidate_budget_ratio": 7.833333333333333,
+            "elapsed_seconds": 75.07137949205935
+          },
+          "7": {
+            "added": [
+              {
+                "site_id": "roof_24",
+                "channel": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "site_id": "roof_19",
+                "channel": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "site_id": "roof_12",
+                "channel": [
+                  2,
+                  0,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_16",
+                "channel": [
+                  0,
+                  2,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_1",
+                "channel": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "site_id": "roof_22",
+                "channel": [
+                  2,
+                  1,
+                  0
+                ]
+              },
+              {
+                "site_id": "roof_15",
+                "channel": [
+                  1,
+                  2,
+                  1
+                ]
+              }
+            ],
+            "metrics": {
+              "rss_coverage": 0.903146557403527,
+              "sinr_coverage": 0.9003795590654261,
+              "joint_coverage": 0.9003795590654261,
+              "joint_by_height": [
+                0.848391653405332,
+                0.8735459793167193,
+                0.9189039160274526,
+                0.9538500887190882
+              ]
+            },
+            "planning_score": 0.9464118869356024,
+            "candidate_budget_ratio": 6.714285714285714,
+            "elapsed_seconds": 88.05788818898145
+          }
+        },
+        "rt_cache": {
+          "generated": 44,
+          "disk_hits": 4
+        }
+      },
+      {
+        "region": "amsterdam_outer_ne",
+        "existing": [
+          {
+            "site_id": "road_2",
+            "channel": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "candidate_count": 47,
+        "legal_candidate_count": 47,
+        "receiver_heights_m": [
+          5.0,
+          10.0,
+          15.0,
+          20.0
+        ],
+        "baseline": {
+          "rss_coverage": 0.28459995722546616,
+          "sinr_coverage": 0.28459995722546616,
+          "joint_coverage": 0.28459995722546616,
+          "joint_by_height": [
+            0.24223807292480173,
+            0.237710068801057,
+            0.3007318487408127,
+            0.3517942658125505
+          ]
+        },
+        "budgets": {
+          "2": {
+            "added": [
+              {
+                "site_id": "roof_22",
+                "channel": [
+                  2,
+                  1,
+                  0
+                ]
+              },
+              {
+                "site_id": "roof_10",
+                "channel": [
+                  2,
+                  0,
+                  1
+                ]
+              }
+            ],
+            "metrics": {
+              "rss_coverage": 0.6994887232608722,
+              "sinr_coverage": 0.699476617260735,
+              "joint_coverage": 0.699476617260735,
+              "joint_by_height": [
+                0.6320612276774092,
+                0.6862059520164994,
+                0.7288241839181332,
+                0.7435630325268985
+              ]
+            },
+            "planning_score": 0.7351177200904453,
+            "candidate_budget_ratio": 23.5,
+            "elapsed_seconds": 161.3967801759718
+          },
+          "3": {
+            "added": [
+              {
+                "site_id": "roof_22",
+                "channel": [
+                  2,
+                  1,
+                  0
+                ]
+              },
+              {
+                "site_id": "roof_10",
+                "channel": [
+                  0,
+                  2,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_11",
+                "channel": [
+                  2,
+                  0,
+                  1
+                ]
+              }
+            ],
+            "metrics": {
+              "rss_coverage": 0.7861152249093059,
+              "sinr_coverage": 0.785760115571948,
+              "joint_coverage": 0.785760115571948,
+              "joint_by_height": [
+                0.7350271602367192,
+                0.7879412854679922,
+                0.8092021751735594,
+                0.8058492443559923
+              ]
+            },
+            "planning_score": 0.8258158768174133,
+            "candidate_budget_ratio": 15.666666666666666,
+            "elapsed_seconds": 36.24448671704158
+          },
+          "4": {
+            "added": [
+              {
+                "site_id": "roof_22",
+                "channel": [
+                  2,
+                  1,
+                  0
+                ]
+              },
+              {
+                "site_id": "roof_10",
+                "channel": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_11",
+                "channel": [
+                  2,
+                  0,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_12",
+                "channel": [
+                  2,
+                  0,
+                  1
+                ]
+              }
+            ],
+            "metrics": {
+              "rss_coverage": 0.8476137056062887,
+              "sinr_coverage": 0.8470447235998402,
+              "joint_coverage": 0.8470447235998402,
+              "joint_by_height": [
+                0.7931136217698409,
+                0.8487504632389669,
+                0.8698343545783642,
+                0.8711051682318552
+              ]
+            },
+            "planning_score": 0.8902254088801547,
+            "candidate_budget_ratio": 11.75,
+            "elapsed_seconds": 41.92543298297096
+          },
+          "5": {
+            "added": [
+              {
+                "site_id": "roof_22",
+                "channel": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "site_id": "roof_10",
+                "channel": [
+                  0,
+                  2,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_11",
+                "channel": [
+                  2,
+                  0,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_12",
+                "channel": [
+                  2,
+                  0,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_0",
+                "channel": [
+                  1,
+                  0,
+                  2
+                ]
+              }
+            ],
+            "metrics": {
+              "rss_coverage": 0.8835201020132278,
+              "sinr_coverage": 0.8823054666661286,
+              "joint_coverage": 0.8823054666661286,
+              "joint_by_height": [
+                0.826764547647559,
+                0.8832960056716562,
+                0.9053141307924966,
+                0.9082809876236084
+              ]
+            },
+            "planning_score": 0.9273148051001234,
+            "candidate_budget_ratio": 9.4,
+            "elapsed_seconds": 47.59940860501956
+          },
+          "6": {
+            "added": [
+              {
+                "site_id": "roof_22",
+                "channel": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "site_id": "roof_10",
+                "channel": [
+                  0,
+                  2,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_11",
+                "channel": [
+                  2,
+                  0,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_12",
+                "channel": [
+                  2,
+                  0,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_0",
+                "channel": [
+                  1,
+                  0,
+                  2
+                ]
+              },
+              {
+                "site_id": "roof_20",
+                "channel": [
+                  0,
+                  2,
+                  1
+                ]
+              }
+            ],
+            "metrics": {
+              "rss_coverage": 0.9159197937137576,
+              "sinr_coverage": 0.9133613923514291,
+              "joint_coverage": 0.9133613923514291,
+              "joint_by_height": [
+                0.8645632668645112,
+                0.9241899360327409,
+                0.9318769491153562,
+                0.9282604639592015
+              ]
+            },
+            "planning_score": 0.9600145248942599,
+            "candidate_budget_ratio": 7.833333333333333,
+            "elapsed_seconds": 53.387984922970645
+          },
+          "7": {
+            "added": [
+              {
+                "site_id": "roof_22",
+                "channel": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "site_id": "roof_10",
+                "channel": [
+                  1,
+                  2,
+                  0
+                ]
+              },
+              {
+                "site_id": "roof_11",
+                "channel": [
+                  2,
+                  0,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_12",
+                "channel": [
+                  2,
+                  0,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_0",
+                "channel": [
+                  1,
+                  0,
+                  2
+                ]
+              },
+              {
+                "site_id": "roof_20",
+                "channel": [
+                  0,
+                  2,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_16",
+                "channel": [
+                  2,
+                  1,
+                  0
+                ]
+              }
+            ],
+            "metrics": {
+              "rss_coverage": 0.9413181820016061,
+              "sinr_coverage": 0.9384732719693637,
+              "joint_coverage": 0.9384732719693637,
+              "joint_by_height": [
+                0.8927300810468406,
+                0.9455714354768542,
+                0.9567472692795913,
+                0.9544747807699484
+              ]
+            },
+            "planning_score": 0.986414181069444,
+            "candidate_budget_ratio": 6.714285714285714,
+            "elapsed_seconds": 87.82141420897096
+          }
+        },
+        "rt_cache": {
+          "generated": 44,
+          "disk_hits": 4
+        }
+      }
+    ],
+    "test": [
+      {
+        "region": "amsterdam_outer_se",
+        "existing": [
+          {
+            "site_id": "road_2",
+            "channel": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "candidate_count": 47,
+        "legal_candidate_count": 47,
+        "receiver_heights_m": [
+          5.0,
+          10.0,
+          15.0,
+          20.0
+        ],
+        "baseline": {
+          "rss_coverage": 0.21366506118198386,
+          "sinr_coverage": 0.21366506118198386,
+          "joint_coverage": 0.21366506118198386,
+          "joint_by_height": [
+            0.19536688944583683,
+            0.1741583287703055,
+            0.2200040709599637,
+            0.2607964629324034
+          ]
+        },
+        "budgets": {
+          "2": {
+            "added": [
+              {
+                "site_id": "roof_7",
+                "channel": [
+                  2,
+                  0,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_13",
+                "channel": [
+                  0,
+                  2,
+                  1
+                ]
+              }
+            ],
+            "metrics": {
+              "rss_coverage": 0.6875081359021088,
+              "sinr_coverage": 0.6874959320489455,
+              "joint_coverage": 0.6874959320489455,
+              "joint_by_height": [
+                0.6582776385407965,
+                0.6797750012444621,
+                0.7037437174127483,
+                0.7047202416165893
+              ]
+            },
+            "planning_score": 0.7225380055107177,
+            "candidate_budget_ratio": 23.5,
+            "elapsed_seconds": 163.08572324796114
+          },
+          "3": {
+            "added": [
+              {
+                "site_id": "roof_7",
+                "channel": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "site_id": "roof_13",
+                "channel": [
+                  0,
+                  2,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_15",
+                "channel": [
+                  1,
+                  2,
+                  1
+                ]
+              }
+            ],
+            "metrics": {
+              "rss_coverage": 0.7591284821661026,
+              "sinr_coverage": 0.7589616961728717,
+              "joint_coverage": 0.7589616961728717,
+              "joint_by_height": [
+                0.7095690615427458,
+                0.7487182039922345,
+                0.7823758748649537,
+                0.7894728648379363
+              ]
+            },
+            "planning_score": 0.7976681202811768,
+            "candidate_budget_ratio": 15.666666666666666,
+            "elapsed_seconds": 36.17493768990971
+          },
+          "4": {
+            "added": [
+              {
+                "site_id": "roof_7",
+                "channel": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "site_id": "roof_13",
+                "channel": [
+                  0,
+                  2,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_15",
+                "channel": [
+                  1,
+                  2,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_16",
+                "channel": [
+                  2,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "metrics": {
+              "rss_coverage": 0.8245940184847695,
+              "sinr_coverage": 0.8239634860713356,
+              "joint_coverage": 0.8239634860713356,
+              "joint_by_height": [
+                0.776890142021721,
+                0.8117543597657093,
+                0.8438473703164389,
+                0.8577544602546938
+              ]
+            },
+            "planning_score": 0.8659931869955741,
+            "candidate_budget_ratio": 11.75,
+            "elapsed_seconds": 41.865347472019494
+          },
+          "5": {
+            "added": [
+              {
+                "site_id": "roof_7",
+                "channel": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "site_id": "roof_13",
+                "channel": [
+                  0,
+                  2,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_15",
+                "channel": [
+                  0,
+                  2,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_16",
+                "channel": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "site_id": "roof_0",
+                "channel": [
+                  2,
+                  0,
+                  1
+                ]
+              }
+            ],
+            "metrics": {
+              "rss_coverage": 0.883196921374642,
+              "sinr_coverage": 0.882053827128352,
+              "joint_coverage": 0.882053827128352,
+              "joint_by_height": [
+                0.8387809802283487,
+                0.8782916023694559,
+                0.897975480294988,
+                0.9084596942429243
+              ]
+            },
+            "planning_score": 0.9270470065304175,
+            "candidate_budget_ratio": 9.4,
+            "elapsed_seconds": 48.39275475696195
+          },
+          "6": {
+            "added": [
+              {
+                "site_id": "roof_7",
+                "channel": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "site_id": "roof_13",
+                "channel": [
+                  0,
+                  2,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_15",
+                "channel": [
+                  0,
+                  2,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_16",
+                "channel": [
+                  2,
+                  1,
+                  0
+                ]
+              },
+              {
+                "site_id": "roof_0",
+                "channel": [
+                  2,
+                  0,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_14",
+                "channel": [
+                  1,
+                  0,
+                  2
+                ]
+              }
+            ],
+            "metrics": {
+              "rss_coverage": 0.923225559750065,
+              "sinr_coverage": 0.9200362861234054,
+              "joint_coverage": 0.9200362861234054,
+              "joint_by_height": [
+                0.8769493177387915,
+                0.9166708148738115,
+                0.9340347910501511,
+                0.9478157984867827
+              ]
+            },
+            "planning_score": 0.9670547069680515,
+            "candidate_budget_ratio": 7.833333333333333,
+            "elapsed_seconds": 54.25418745400384
+          },
+          "7": {
+            "added": [
+              {
+                "site_id": "roof_7",
+                "channel": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "site_id": "roof_13",
+                "channel": [
+                  0,
+                  2,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_15",
+                "channel": [
+                  1,
+                  2,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_16",
+                "channel": [
+                  2,
+                  1,
+                  0
+                ]
+              },
+              {
+                "site_id": "roof_0",
+                "channel": [
+                  2,
+                  0,
+                  1
+                ]
+              },
+              {
+                "site_id": "roof_14",
+                "channel": [
+                  1,
+                  0,
+                  2
+                ]
+              },
+              {
+                "site_id": "roof_24",
+                "channel": [
+                  2,
+                  0,
+                  2
+                ]
+              }
+            ],
+            "metrics": {
+              "rss_coverage": 0.9453633493881801,
+              "sinr_coverage": 0.9410553892215568,
+              "joint_coverage": 0.9410553892215568,
+              "joint_by_height": [
+                0.9017683096630466,
+                0.9425556274578127,
+                0.9541234127170526,
+                0.9617959336177102
+              ]
+            },
+            "planning_score": 0.9891985566909658,
+            "candidate_budget_ratio": 6.714285714285714,
+            "elapsed_seconds": 88.53610869497061
+          }
+        },
+        "rt_cache": {
+          "generated": 44,
+          "disk_hits": 4
+        }
+      }
+    ]
+  },
+  "summary": {
+    "train": {
+      "2": {
+        "joint_coverage": 0.6996573388633309,
+        "sinr_coverage": 0.6996573388633309,
+        "rss_coverage": 0.6997080208688528
+      },
+      "3": {
+        "joint_coverage": 0.7746811994384373,
+        "sinr_coverage": 0.7746811994384373,
+        "rss_coverage": 0.7750861495158542
+      },
+      "4": {
+        "joint_coverage": 0.8304857617650669,
+        "sinr_coverage": 0.8304857617650669,
+        "rss_coverage": 0.8317053366920734
+      },
+      "5": {
+        "joint_coverage": 0.8666839247574947,
+        "sinr_coverage": 0.8666839247574947,
+        "rss_coverage": 0.8682688301695438
+      },
+      "6": {
+        "joint_coverage": 0.8989881432690912,
+        "sinr_coverage": 0.8989881432690912,
+        "rss_coverage": 0.9013745683236429
+      },
+      "7": {
+        "joint_coverage": 0.9194264155173949,
+        "sinr_coverage": 0.9194264155173949,
+        "rss_coverage": 0.9222323697025665
+      }
+    },
+    "test": {
+      "2": {
+        "joint_coverage": 0.6874959320489455,
+        "sinr_coverage": 0.6874959320489455,
+        "rss_coverage": 0.6875081359021088
+      },
+      "3": {
+        "joint_coverage": 0.7589616961728717,
+        "sinr_coverage": 0.7589616961728717,
+        "rss_coverage": 0.7591284821661026
+      },
+      "4": {
+        "joint_coverage": 0.8239634860713356,
+        "sinr_coverage": 0.8239634860713356,
+        "rss_coverage": 0.8245940184847695
+      },
+      "5": {
+        "joint_coverage": 0.882053827128352,
+        "sinr_coverage": 0.882053827128352,
+        "rss_coverage": 0.883196921374642
+      },
+      "6": {
+        "joint_coverage": 0.9200362861234054,
+        "sinr_coverage": 0.9200362861234054,
+        "rss_coverage": 0.923225559750065
+      },
+      "7": {
+        "joint_coverage": 0.9410553892215568,
+        "sinr_coverage": 0.9410553892215568,
+        "rss_coverage": 0.9453633493881801
+      }
+    }
+  }
+}

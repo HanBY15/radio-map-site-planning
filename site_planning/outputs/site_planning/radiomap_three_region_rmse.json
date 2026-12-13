@@ -1,0 +1,27 @@
+{
+  "checkpoint": "D:\\4-code\\Python Project\\results_on_autodl\\site_planning\\outputs\\three_sector_planning_finetune\\best.pt",
+  "checkpoint_epoch": 20,
+  "split": "D:\\4-code\\Python Project\\results_on_autodl\\site_planning\\outputs\\site_planning\\v4_radiomap_split.json",
+  "validity_mode": "geometry",
+  "observation_mode": "zero",
+  "rss_range_dbm": [
+    -160.0,
+    -30.0
+  ],
+  "regions": {
+    "berlin_east": {
+      "sites": 48,
+      "sector_maps": 144,
+      "valid_cells": 31996368,
+      "rmse_normalized": 0.12429932672104856,
+      "rmse_dbm": 16.15891247373631
+    },
+    "amsterdam_west": {
+      "sites": 48,
+      "sector_maps": 144,
+      "valid_cells": 28067472,
+      "rmse_normalized": 0.11733707969341978,
+      "rmse_dbm": 15.253820360144571
+    }
+  }
+}

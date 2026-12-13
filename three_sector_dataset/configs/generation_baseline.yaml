@@ -1,0 +1,51 @@
+# Design baseline; this file is not yet consumed by an RT generator.
+regions:
+  target_count: 300  # candidate regions; retain at least 200 after OSM quality audit
+  preferred_geographies: [Europe, North_America]
+  split_unit: region_id
+
+buildings:
+  height_priority: [height_tag, levels_tag, default]
+  default_height_m: 20.0
+  levels_to_m: 3.0  # explicit dataset assumption, not an OSM measurement
+
+sites:
+  candidate_types: [roadside, rooftop]
+  scenarios:
+    roadside:
+      name: UMi_street_canyon
+      nominal_antenna_height_agl_m: 10.0
+      tx_power_dbm: 36.0
+      downtilt_deg: 12.0
+    rooftop:
+      name: UMa
+      nominal_antenna_height_agl_m: 25.0
+      require_antenna_above_roof: true
+      tx_power_dbm: 46.0
+      downtilt_deg: 14.0
+
+radio:
+  target: rss_dbm
+  pilot_frequency_hz: 3.5e9  # provisional n78 example; expand only after pilot
+  # Scenario-specific tx_power_dbm values are set under sites.scenarios.
+  antenna:
+    element_pattern: tr38901
+    polarization: V
+    array_rows: 10
+    array_cols: 1
+    vertical_spacing_wavelengths: 0.5
+    # Scenario downtilts are set under sites.scenarios.
+
+ray_tracing:
+  los_enabled: true
+  max_depth: 2
+  specular_reflection_enabled: true
+  diffuse_reflection_enabled: false
+  refraction_enabled: false
+  diffraction_enabled: false
+  samples_per_tx: 1000000  # pilot value; run convergence test before bulk generation
+
+labels:
+  output: per_sector_rss
+  invalid_receiver_mask: true
+  normalize_globally: true

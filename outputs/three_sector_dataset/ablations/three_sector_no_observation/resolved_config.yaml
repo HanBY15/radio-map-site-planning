@@ -1,0 +1,84 @@
+experiment:
+  name: three_sector_no_observation
+  device: cuda:1
+model:
+  name: unrolled_radio_net
+  params:
+    n_iters: 6
+    env_channels: 32
+    input_env_channels: 4
+    parameter_sharing: shared
+    clamp_output: true
+    observation_enabled: false
+    initializer:
+      name: sector_rss_physics
+      params:
+        rss_min_dbm: -160.0
+        rss_max_dbm: -30.0
+        nlos_penalty_db: 20.0
+    consistency:
+      name: hard
+      params: {}
+data:
+  name: three_sector_rss
+  params:
+    root: /sdb/hby2024/three_sector_dataset/artifacts
+    batch_size: 4
+    num_workers: 4
+    pin_memory: true
+    split_ratios:
+    - 0.8
+    - 0.1
+    - 0.1
+    split_seed: 42
+    rss_range_dbm:
+    - -160.0
+    - -30.0
+    building_height_scale_m: 50.0
+    los_mode: raytrace
+    min_samples_per_tx: 1000000
+    validity_mode: ray_hit
+sampler:
+  name: fixed_count
+  params:
+    count: 256
+    valid_only: true
+objective:
+  name: radio_map
+  params:
+    reconstruction_weight: 1.0
+    observed_weight: 0.0
+    consistency_weight: 0.0
+    sampling_regularization_weight: 0.0
+    use_valid_mask: true
+metrics:
+  name: radio_map
+  params:
+    layerwise: true
+    data_range: 1.0
+optimizer:
+  name: adamw
+  params:
+    lr: 0.0001
+    weight_decay: 1.0e-05
+scheduler:
+  name: cosine
+  params:
+    t_max: 50
+    eta_min: 1.0e-06
+trainer:
+  epochs: 50
+  observation:
+    train_mode: zero
+    zero_probability: 0.25
+    exclude_observed_from_metrics: true
+  train_model: true
+  model_lr: 0.0001
+  frozen_model_mode: eval
+  amp: true
+  deterministic: true
+  validation_seed: 10042
+  gradient_accumulation: 1
+  gradient_clip_norm: 1.0
+  monitor: loss
+  print_every: 1

@@ -1,0 +1,14 @@
+{
+  "channel_count": 3,
+  "evaluation": {
+    "bandwidth_hz": 20000000.0,
+    "noise_figure_db": 7.0,
+    "temperature_k": 290.0,
+    "rss_threshold_dbm": -100.0,
+    "sinr_threshold_db": 0.0,
+    "same_site_interference": true,
+    "min_site_spacing_m": 100.0,
+    "rss_weight": 0.05,
+    "rooftop_bonus": 0.001
+  }
+}

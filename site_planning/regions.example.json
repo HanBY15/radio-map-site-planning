@@ -1,0 +1,9 @@
+{
+  "train": [
+    {"region": "amsterdam_outer_nw", "existing": [{"site_id": "road_2", "channel": [0, 1, 2]}]},
+    {"region": "amsterdam_outer_ne", "existing": [{"site_id": "road_2", "channel": [0, 1, 2]}]}
+  ],
+  "test": [
+    {"region": "amsterdam_outer_se", "existing": [{"site_id": "road_2", "channel": [0, 1, 2]}]}
+  ]
+}

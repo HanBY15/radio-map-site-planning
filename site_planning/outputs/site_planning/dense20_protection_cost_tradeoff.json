@@ -1,0 +1,612 @@
+{
+  "objective": "joint_pp - protection_weight*existing_loss_pp - roof_surcharge_pp*new_roof_count",
+  "cost_note": "Site type is available; actual CAPEX/OPEX is not in the dataset. Surcharge is a sensitivity assumption.",
+  "rows": [
+    {
+      "region": "amsterdam_west",
+      "p0_count": 8,
+      "k": 6,
+      "greedy": {
+        "joint_pp": 59.11663152278196,
+        "initial_joint_pp": 36.551179244073,
+        "existing_loss_pp": 5.5481163390846175,
+        "road_count": 1,
+        "roof_count": 5,
+        "illustrative_cost_units_road1_roof2": 11
+      },
+      "beam": {
+        "joint_pp": 59.11663152278196,
+        "initial_joint_pp": 36.551179244073,
+        "existing_loss_pp": 5.5481163390846175,
+        "road_count": 1,
+        "roof_count": 5,
+        "illustrative_cost_units_road1_roof2": 11
+      }
+    },
+    {
+      "region": "amsterdam_west",
+      "p0_count": 12,
+      "k": 6,
+      "greedy": {
+        "joint_pp": 58.052053993320094,
+        "initial_joint_pp": 48.175339766972954,
+        "existing_loss_pp": 6.173523572055225,
+        "road_count": 1,
+        "roof_count": 5,
+        "illustrative_cost_units_road1_roof2": 11
+      },
+      "beam": {
+        "joint_pp": 58.052053993320094,
+        "initial_joint_pp": 48.175339766972954,
+        "existing_loss_pp": 6.173523572055225,
+        "road_count": 1,
+        "roof_count": 5,
+        "illustrative_cost_units_road1_roof2": 11
+      }
+    },
+    {
+      "region": "amsterdam_west",
+      "p0_count": 10,
+      "k": 4,
+      "greedy": {
+        "joint_pp": 56.15120592264241,
+        "initial_joint_pp": 41.640116359606594,
+        "existing_loss_pp": 5.147937797889314,
+        "road_count": 1,
+        "roof_count": 3,
+        "illustrative_cost_units_road1_roof2": 7
+      },
+      "beam": {
+        "joint_pp": 56.15120592264241,
+        "initial_joint_pp": 41.640116359606594,
+        "existing_loss_pp": 5.147937797889314,
+        "road_count": 1,
+        "roof_count": 3,
+        "illustrative_cost_units_road1_roof2": 7
+      }
+    },
+    {
+      "region": "amsterdam_west",
+      "p0_count": 10,
+      "k": 6,
+      "greedy": {
+        "joint_pp": 57.2465664168116,
+        "initial_joint_pp": 41.640116359606594,
+        "existing_loss_pp": 6.416708993243139,
+        "road_count": 2,
+        "roof_count": 4,
+        "illustrative_cost_units_road1_roof2": 10
+      },
+      "beam": {
+        "joint_pp": 57.366619979170196,
+        "initial_joint_pp": 41.640116359606594,
+        "existing_loss_pp": 5.226434357893009,
+        "road_count": 2,
+        "roof_count": 4,
+        "illustrative_cost_units_road1_roof2": 10
+      }
+    },
+    {
+      "region": "barcelona_nw",
+      "p0_count": 8,
+      "k": 6,
+      "greedy": {
+        "joint_pp": 52.114371328047405,
+        "initial_joint_pp": 27.695570930761072,
+        "existing_loss_pp": 2.0950120364291367,
+        "road_count": 4,
+        "roof_count": 2,
+        "illustrative_cost_units_road1_roof2": 8
+      },
+      "beam": {
+        "joint_pp": 52.114371328047405,
+        "initial_joint_pp": 27.695570930761072,
+        "existing_loss_pp": 2.0950120364291367,
+        "road_count": 4,
+        "roof_count": 2,
+        "illustrative_cost_units_road1_roof2": 8
+      }
+    },
+    {
+      "region": "barcelona_nw",
+      "p0_count": 12,
+      "k": 6,
+      "greedy": {
+        "joint_pp": 53.631971449253406,
+        "initial_joint_pp": 30.945406797636483,
+        "existing_loss_pp": 2.770062118074845,
+        "road_count": 3,
+        "roof_count": 3,
+        "illustrative_cost_units_road1_roof2": 9
+      },
+      "beam": {
+        "joint_pp": 53.631971449253406,
+        "initial_joint_pp": 30.945406797636483,
+        "existing_loss_pp": 2.770062118074845,
+        "road_count": 3,
+        "roof_count": 3,
+        "illustrative_cost_units_road1_roof2": 9
+      }
+    },
+    {
+      "region": "barcelona_nw",
+      "p0_count": 10,
+      "k": 4,
+      "greedy": {
+        "joint_pp": 47.61291517263438,
+        "initial_joint_pp": 28.674477719980473,
+        "existing_loss_pp": 1.725502079019578,
+        "road_count": 3,
+        "roof_count": 1,
+        "illustrative_cost_units_road1_roof2": 5
+      },
+      "beam": {
+        "joint_pp": 47.61291517263438,
+        "initial_joint_pp": 28.674477719980473,
+        "existing_loss_pp": 1.725502079019578,
+        "road_count": 3,
+        "roof_count": 1,
+        "illustrative_cost_units_road1_roof2": 5
+      }
+    },
+    {
+      "region": "barcelona_nw",
+      "p0_count": 10,
+      "k": 6,
+      "greedy": {
+        "joint_pp": 53.20522532532027,
+        "initial_joint_pp": 28.674477719980473,
+        "existing_loss_pp": 2.9964816591754624,
+        "road_count": 3,
+        "roof_count": 3,
+        "illustrative_cost_units_road1_roof2": 9
+      },
+      "beam": {
+        "joint_pp": 53.20522532532027,
+        "initial_joint_pp": 28.674477719980473,
+        "existing_loss_pp": 2.9964816591754624,
+        "road_count": 3,
+        "roof_count": 3,
+        "illustrative_cost_units_road1_roof2": 9
+      }
+    },
+    {
+      "region": "berlin_east",
+      "p0_count": 8,
+      "k": 6,
+      "greedy": {
+        "joint_pp": 69.17915183373313,
+        "initial_joint_pp": 32.83977731472522,
+        "existing_loss_pp": 7.228270408691387,
+        "road_count": 1,
+        "roof_count": 5,
+        "illustrative_cost_units_road1_roof2": 11
+      },
+      "beam": {
+        "joint_pp": 70.58961192095303,
+        "initial_joint_pp": 32.83977731472522,
+        "existing_loss_pp": 6.435280404325891,
+        "road_count": 1,
+        "roof_count": 5,
+        "illustrative_cost_units_road1_roof2": 11
+      }
+    },
+    {
+      "region": "berlin_east",
+      "p0_count": 12,
+      "k": 6,
+      "greedy": {
+        "joint_pp": 65.77811581614513,
+        "initial_joint_pp": 46.786410257564235,
+        "existing_loss_pp": 8.994270849741445,
+        "road_count": 1,
+        "roof_count": 5,
+        "illustrative_cost_units_road1_roof2": 11
+      },
+      "beam": {
+        "joint_pp": 65.77811581614513,
+        "initial_joint_pp": 46.786410257564235,
+        "existing_loss_pp": 8.994270849741445,
+        "road_count": 1,
+        "roof_count": 5,
+        "illustrative_cost_units_road1_roof2": 11
+      }
+    },
+    {
+      "region": "berlin_east",
+      "p0_count": 10,
+      "k": 4,
+      "greedy": {
+        "joint_pp": 70.26152468305153,
+        "initial_joint_pp": 59.560660134925314,
+        "existing_loss_pp": 4.415001102625148,
+        "road_count": 0,
+        "roof_count": 4,
+        "illustrative_cost_units_road1_roof2": 8
+      },
+      "beam": {
+        "joint_pp": 70.29437841194975,
+        "initial_joint_pp": 59.560660134925314,
+        "existing_loss_pp": 3.7462251965598097,
+        "road_count": 1,
+        "roof_count": 3,
+        "illustrative_cost_units_road1_roof2": 7
+      }
+    },
+    {
+      "region": "berlin_east",
+      "p0_count": 10,
+      "k": 6,
+      "greedy": {
+        "joint_pp": 71.47531244796285,
+        "initial_joint_pp": 59.560660134925314,
+        "existing_loss_pp": 5.94472472625643,
+        "road_count": 1,
+        "roof_count": 5,
+        "illustrative_cost_units_road1_roof2": 11
+      },
+      "beam": {
+        "joint_pp": 71.86010612204485,
+        "initial_joint_pp": 59.560660134925314,
+        "existing_loss_pp": 5.072075680589747,
+        "road_count": 2,
+        "roof_count": 4,
+        "illustrative_cost_units_road1_roof2": 10
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "protection_weight": 0,
+      "roof_surcharge_pp": -0.5,
+      "mean_beam_minus_greedy_pp": 0.07901342104655977,
+      "beam_wins": 2,
+      "ties": 8,
+      "greedy_wins": 2,
+      "case_gaps_pp": [
+        0.0,
+        0.0,
+        0.0,
+        0.1200535623585921,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.410460087219903,
+        0.0,
+        -0.4671462711017824,
+        -0.1152063259179954
+      ]
+    },
+    {
+      "protection_weight": 0,
+      "roof_surcharge_pp": 0,
+      "mean_beam_minus_greedy_pp": 0.1623467543798931,
+      "beam_wins": 4,
+      "ties": 8,
+      "greedy_wins": 0,
+      "case_gaps_pp": [
+        0.0,
+        0.0,
+        0.0,
+        0.1200535623585921,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.410460087219903,
+        0.0,
+        0.03285372889821758,
+        0.3847936740820046
+      ]
+    },
+    {
+      "protection_weight": 0,
+      "roof_surcharge_pp": 0.5,
+      "mean_beam_minus_greedy_pp": 0.24568008771322644,
+      "beam_wins": 4,
+      "ties": 8,
+      "greedy_wins": 0,
+      "case_gaps_pp": [
+        0.0,
+        0.0,
+        0.0,
+        0.1200535623585921,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.410460087219903,
+        0.0,
+        0.5328537288982176,
+        0.8847936740820046
+      ]
+    },
+    {
+      "protection_weight": 0,
+      "roof_surcharge_pp": 1,
+      "mean_beam_minus_greedy_pp": 0.3290134210465598,
+      "beam_wins": 4,
+      "ties": 8,
+      "greedy_wins": 0,
+      "case_gaps_pp": [
+        0.0,
+        0.0,
+        0.0,
+        0.1200535623585921,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.410460087219903,
+        0.0,
+        1.0328537288982176,
+        1.3847936740820046
+      ]
+    },
+    {
+      "protection_weight": 0.2,
+      "roof_surcharge_pp": -0.5,
+      "mean_beam_minus_greedy_pp": 0.13775824757068733,
+      "beam_wins": 3,
+      "ties": 8,
+      "greedy_wins": 1,
+      "case_gaps_pp": [
+        0.0,
+        0.0,
+        0.0,
+        0.3581084894286164,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5690580880930014,
+        0.0,
+        -0.3333910898887069,
+        0.05932348321533709
+      ]
+    },
+    {
+      "protection_weight": 0.2,
+      "roof_surcharge_pp": 0,
+      "mean_beam_minus_greedy_pp": 0.22109158090402067,
+      "beam_wins": 4,
+      "ties": 8,
+      "greedy_wins": 0,
+      "case_gaps_pp": [
+        0.0,
+        0.0,
+        0.0,
+        0.3581084894286164,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5690580880930014,
+        0.0,
+        0.16660891011129308,
+        0.5593234832153371
+      ]
+    },
+    {
+      "protection_weight": 0.2,
+      "roof_surcharge_pp": 0.5,
+      "mean_beam_minus_greedy_pp": 0.304424914237354,
+      "beam_wins": 4,
+      "ties": 8,
+      "greedy_wins": 0,
+      "case_gaps_pp": [
+        0.0,
+        0.0,
+        0.0,
+        0.3581084894286164,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5690580880930014,
+        0.0,
+        0.6666089101112931,
+        1.059323483215337
+      ]
+    },
+    {
+      "protection_weight": 0.2,
+      "roof_surcharge_pp": 1,
+      "mean_beam_minus_greedy_pp": 0.38775824757068733,
+      "beam_wins": 4,
+      "ties": 8,
+      "greedy_wins": 0,
+      "case_gaps_pp": [
+        0.0,
+        0.0,
+        0.0,
+        0.3581084894286164,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5690580880930014,
+        0.0,
+        1.166608910111293,
+        1.559323483215337
+      ]
+    },
+    {
+      "protection_weight": 0.5,
+      "roof_surcharge_pp": -0.5,
+      "mean_beam_minus_greedy_pp": 0.22587548735687987,
+      "beam_wins": 3,
+      "ties": 8,
+      "greedy_wins": 1,
+      "case_gaps_pp": [
+        0.0,
+        0.0,
+        0.0,
+        0.7151908800336528,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.8069550894026634,
+        0.0,
+        -0.13275831806910787,
+        0.32111819691535004
+      ]
+    },
+    {
+      "protection_weight": 0.5,
+      "roof_surcharge_pp": 0,
+      "mean_beam_minus_greedy_pp": 0.3092088206902132,
+      "beam_wins": 4,
+      "ties": 8,
+      "greedy_wins": 0,
+      "case_gaps_pp": [
+        0.0,
+        0.0,
+        0.0,
+        0.7151908800336528,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.8069550894026634,
+        0.0,
+        0.3672416819308921,
+        0.82111819691535
+      ]
+    },
+    {
+      "protection_weight": 0.5,
+      "roof_surcharge_pp": 0.5,
+      "mean_beam_minus_greedy_pp": 0.39254215402354653,
+      "beam_wins": 4,
+      "ties": 8,
+      "greedy_wins": 0,
+      "case_gaps_pp": [
+        0.0,
+        0.0,
+        0.0,
+        0.7151908800336528,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.8069550894026634,
+        0.0,
+        0.8672416819308921,
+        1.32111819691535
+      ]
+    },
+    {
+      "protection_weight": 0.5,
+      "roof_surcharge_pp": 1,
+      "mean_beam_minus_greedy_pp": 0.47587548735687984,
+      "beam_wins": 4,
+      "ties": 8,
+      "greedy_wins": 0,
+      "case_gaps_pp": [
+        0.0,
+        0.0,
+        0.0,
+        0.7151908800336528,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.8069550894026634,
+        0.0,
+        1.3672416819308921,
+        1.82111819691535
+      ]
+    },
+    {
+      "protection_weight": 1,
+      "roof_surcharge_pp": -0.5,
+      "mean_beam_minus_greedy_pp": 0.372737553667197,
+      "beam_wins": 4,
+      "ties": 8,
+      "greedy_wins": 0,
+      "case_gaps_pp": [
+        0.0,
+        0.0,
+        0.0,
+        1.3103281977087207,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.2034500915853954,
+        0.0,
+        0.20162963496356667,
+        0.7574427197486813
+      ]
+    },
+    {
+      "protection_weight": 1,
+      "roof_surcharge_pp": 0,
+      "mean_beam_minus_greedy_pp": 0.45607088700053033,
+      "beam_wins": 4,
+      "ties": 8,
+      "greedy_wins": 0,
+      "case_gaps_pp": [
+        0.0,
+        0.0,
+        0.0,
+        1.3103281977087207,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.2034500915853954,
+        0.0,
+        0.7016296349635667,
+        1.2574427197486813
+      ]
+    },
+    {
+      "protection_weight": 1,
+      "roof_surcharge_pp": 0.5,
+      "mean_beam_minus_greedy_pp": 0.5394042203338637,
+      "beam_wins": 4,
+      "ties": 8,
+      "greedy_wins": 0,
+      "case_gaps_pp": [
+        0.0,
+        0.0,
+        0.0,
+        1.3103281977087207,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.2034500915853954,
+        0.0,
+        1.2016296349635667,
+        1.7574427197486813
+      ]
+    },
+    {
+      "protection_weight": 1,
+      "roof_surcharge_pp": 1,
+      "mean_beam_minus_greedy_pp": 0.622737553667197,
+      "beam_wins": 4,
+      "ties": 8,
+      "greedy_wins": 0,
+      "case_gaps_pp": [
+        0.0,
+        0.0,
+        0.0,
+        1.3103281977087207,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.2034500915853954,
+        0.0,
+        1.7016296349635667,
+        2.2574427197486813
+      ]
+    }
+  ]
+}

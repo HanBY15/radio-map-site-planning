@@ -1,0 +1,175 @@
+{
+  "rows": [
+    {
+      "region": "amsterdam_west",
+      "p0_count": 8,
+      "gap_joint_pp": 0.0,
+      "greedy": {
+        "p0_lost_area_pp": 5.5481163390846175,
+        "p0_lost_fraction_pct": 15.179035133276251,
+        "fragile_area_pp": 1.8987958730305317,
+        "min_height_joint_pct": 49.77643902668612,
+        "joint_pct": 59.11663152278196
+      },
+      "beam": {
+        "p0_lost_area_pp": 5.5481163390846175,
+        "p0_lost_fraction_pct": 15.179035133276251,
+        "fragile_area_pp": 1.8987958730305317,
+        "min_height_joint_pct": 49.77643902668612,
+        "joint_pct": 59.11663152278196
+      }
+    },
+    {
+      "region": "amsterdam_west",
+      "p0_count": 12,
+      "gap_joint_pp": 0.0,
+      "greedy": {
+        "p0_lost_area_pp": 6.173523572055225,
+        "p0_lost_fraction_pct": 12.814696485623003,
+        "fragile_area_pp": 2.308722353049822,
+        "min_height_joint_pct": 52.79804207652845,
+        "joint_pct": 58.052053993320094
+      },
+      "beam": {
+        "p0_lost_area_pp": 6.173523572055225,
+        "p0_lost_fraction_pct": 12.814696485623003,
+        "fragile_area_pp": 2.308722353049822,
+        "min_height_joint_pct": 52.79804207652845,
+        "joint_pct": 58.052053993320094
+      }
+    },
+    {
+      "region": "amsterdam_west",
+      "p0_count": 10,
+      "gap_joint_pp": 0.12005356235859077,
+      "greedy": {
+        "p0_lost_area_pp": 6.416708993243139,
+        "p0_lost_fraction_pct": 15.409920898942856,
+        "fragile_area_pp": 2.176355604808299,
+        "min_height_joint_pct": 49.5905304278251,
+        "joint_pct": 57.2465664168116
+      },
+      "beam": {
+        "p0_lost_area_pp": 5.226434357893009,
+        "p0_lost_fraction_pct": 12.551440329218106,
+        "fragile_area_pp": 1.945483369503317,
+        "min_height_joint_pct": 48.42801336659293,
+        "joint_pct": 57.366619979170196
+      }
+    },
+    {
+      "region": "barcelona_nw",
+      "p0_count": 8,
+      "gap_joint_pp": 0.0,
+      "greedy": {
+        "p0_lost_area_pp": 2.0950120364291367,
+        "p0_lost_fraction_pct": 7.564429856552395,
+        "fragile_area_pp": 0.8273992895981684,
+        "min_height_joint_pct": 48.05365317057592,
+        "joint_pct": 52.114371328047405
+      },
+      "beam": {
+        "p0_lost_area_pp": 2.0950120364291367,
+        "p0_lost_fraction_pct": 7.564429856552395,
+        "fragile_area_pp": 0.8273992895981684,
+        "min_height_joint_pct": 48.05365317057592,
+        "joint_pct": 52.114371328047405
+      }
+    },
+    {
+      "region": "barcelona_nw",
+      "p0_count": 12,
+      "gap_joint_pp": 0.0,
+      "greedy": {
+        "p0_lost_area_pp": 2.770062118074845,
+        "p0_lost_fraction_pct": 8.951448388412892,
+        "fragile_area_pp": 1.118630372203424,
+        "min_height_joint_pct": 49.15723359710443,
+        "joint_pct": 53.631971449253406
+      },
+      "beam": {
+        "p0_lost_area_pp": 2.770062118074845,
+        "p0_lost_fraction_pct": 8.951448388412892,
+        "fragile_area_pp": 1.118630372203424,
+        "min_height_joint_pct": 49.15723359710443,
+        "joint_pct": 53.631971449253406
+      }
+    },
+    {
+      "region": "barcelona_nw",
+      "p0_count": 10,
+      "gap_joint_pp": 0.0,
+      "greedy": {
+        "p0_lost_area_pp": 2.9964816591754624,
+        "p0_lost_fraction_pct": 10.449995596911968,
+        "fragile_area_pp": 1.0395097890678922,
+        "min_height_joint_pct": 48.795287605124024,
+        "joint_pct": 53.20522532532027
+      },
+      "beam": {
+        "p0_lost_area_pp": 2.9964816591754624,
+        "p0_lost_fraction_pct": 10.449995596911968,
+        "fragile_area_pp": 1.0395097890678922,
+        "min_height_joint_pct": 48.795287605124024,
+        "joint_pct": 53.20522532532027
+      }
+    },
+    {
+      "region": "berlin_east",
+      "p0_count": 8,
+      "gap_joint_pp": 1.4104600872199002,
+      "greedy": {
+        "p0_lost_area_pp": 7.228270408691387,
+        "p0_lost_fraction_pct": 22.01071687977086,
+        "fragile_area_pp": 2.0049775649536223,
+        "min_height_joint_pct": 66.8481239958416,
+        "joint_pct": 69.17915183373313
+      },
+      "beam": {
+        "p0_lost_area_pp": 6.435280404325891,
+        "p0_lost_fraction_pct": 19.595992818868286,
+        "fragile_area_pp": 2.258356323442711,
+        "min_height_joint_pct": 69.09444600141777,
+        "joint_pct": 70.58961192095303
+      }
+    },
+    {
+      "region": "berlin_east",
+      "p0_count": 12,
+      "gap_joint_pp": 0.0,
+      "greedy": {
+        "p0_lost_area_pp": 8.994270849741445,
+        "p0_lost_fraction_pct": 19.224109736624406,
+        "fragile_area_pp": 3.055846838616183,
+        "min_height_joint_pct": 62.648576468454806,
+        "joint_pct": 65.77811581614513
+      },
+      "beam": {
+        "p0_lost_area_pp": 8.994270849741445,
+        "p0_lost_fraction_pct": 19.224109736624406,
+        "fragile_area_pp": 3.055846838616183,
+        "min_height_joint_pct": 62.648576468454806,
+        "joint_pct": 65.77811581614513
+      }
+    },
+    {
+      "region": "berlin_east",
+      "p0_count": 10,
+      "gap_joint_pp": 0.3847936740820068,
+      "greedy": {
+        "p0_lost_area_pp": 5.94472472625643,
+        "p0_lost_fraction_pct": 9.98095842589654,
+        "fragile_area_pp": 2.2682574472202597,
+        "min_height_joint_pct": 68.40205080861867,
+        "joint_pct": 71.47531244796285
+      },
+      "beam": {
+        "p0_lost_area_pp": 5.072075680589747,
+        "p0_lost_fraction_pct": 8.51581508515815,
+        "fragile_area_pp": 2.2394541780492085,
+        "min_height_joint_pct": 69.79673255411399,
+        "joint_pct": 71.86010612204485
+      }
+    }
+  ]
+}

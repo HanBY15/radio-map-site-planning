@@ -1,0 +1,28 @@
+# Twenty-five urban centers; four non-overlapping 1.28 km tiles around each.
+# Coordinates are approximate centers used only to request OSM building/road data.
+cities:
+  - {id: munich, lat: 48.1374, lon: 11.5755}
+  - {id: berlin, lat: 52.5200, lon: 13.4050}
+  - {id: hamburg, lat: 53.5503, lon: 10.0007}
+  - {id: vienna, lat: 48.2082, lon: 16.3738}
+  - {id: prague, lat: 50.0755, lon: 14.4378}
+  - {id: paris, lat: 48.8566, lon: 2.3522}
+  - {id: lyon, lat: 45.7640, lon: 4.8357}
+  - {id: amsterdam, lat: 52.3676, lon: 4.9041}
+  - {id: rotterdam, lat: 51.9244, lon: 4.4777}
+  - {id: brussels, lat: 50.8503, lon: 4.3517}
+  - {id: copenhagen, lat: 55.6761, lon: 12.5683}
+  - {id: stockholm, lat: 59.3293, lon: 18.0686}
+  - {id: zurich, lat: 47.3769, lon: 8.5417}
+  - {id: milan, lat: 45.4642, lon: 9.1900}
+  - {id: rome, lat: 41.9028, lon: 12.4964}
+  - {id: madrid, lat: 40.4168, lon: -3.7038}
+  - {id: barcelona, lat: 41.3874, lon: 2.1686}
+  - {id: london, lat: 51.5074, lon: -0.1278}
+  - {id: toronto, lat: 43.6532, lon: -79.3832}
+  - {id: montreal, lat: 45.5019, lon: -73.5674}
+  - {id: new_york, lat: 40.7549, lon: -73.9840}
+  - {id: boston, lat: 42.3601, lon: -71.0589}
+  - {id: chicago, lat: 41.8819, lon: -87.6278}
+  - {id: seattle, lat: 47.6062, lon: -122.3321}
+  - {id: vancouver, lat: 49.2827, lon: -123.1207}

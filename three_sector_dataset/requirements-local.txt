@@ -1,0 +1,6 @@
+pyproj>=3.6
+shapely>=2.0
+osmium>=4.3,<5
+numpy>=1.24
+PyYAML>=6.0
+matplotlib>=3.8

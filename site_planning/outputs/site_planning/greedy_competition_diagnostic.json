@@ -1,0 +1,1798 @@
+{
+  "budget": 7,
+  "regions": [
+    "amsterdam_west",
+    "barcelona_nw",
+    "berlin_east"
+  ],
+  "by_threshold": {
+    "0.0": {
+      "amsterdam_west": [
+        {
+          "step": 1,
+          "legal_sites": 46,
+          "legal_actions": 276,
+          "positive_actions": 276,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.014492753623188406,
+          "mean_destroyed_pp": 7.435498721577527e-06,
+          "max_destroyed_pp": 0.0005130494117888493,
+          "mean_gained_pp": 6.429512922041695,
+          "old_joint_coverage": 0.04169552569607979,
+          "greedy_choice": {
+            "index": 35,
+            "site": "roof_20",
+            "channels": [
+              0,
+              1,
+              2
+            ],
+            "delta_score_pp": 17.02988333256376,
+            "delta_joint_pp": 16.171317459584532,
+            "gained_pp": 16.171317459584532,
+            "destroyed_pp": 0.0
+          }
+        },
+        {
+          "step": 2,
+          "legal_sites": 45,
+          "legal_actions": 270,
+          "positive_actions": 270,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.23703703703703705,
+          "mean_destroyed_pp": 0.00026222525491430076,
+          "max_destroyed_pp": 0.004104395294310795,
+          "mean_gained_pp": 4.821296339050413,
+          "old_joint_coverage": 0.20340870029192512,
+          "greedy_choice": {
+            "index": 38,
+            "site": "roof_23",
+            "channels": [
+              0,
+              1,
+              2
+            ],
+            "delta_score_pp": 14.051466808268307,
+            "delta_joint_pp": 13.366476325334894,
+            "gained_pp": 13.366476325334894,
+            "destroyed_pp": 0.0
+          }
+        },
+        {
+          "step": 3,
+          "legal_sites": 44,
+          "legal_actions": 264,
+          "positive_actions": 264,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.7878787878787878,
+          "mean_destroyed_pp": 0.005456980107208671,
+          "max_destroyed_pp": 0.04412224941384105,
+          "mean_gained_pp": 3.7447243362190035,
+          "old_joint_coverage": 0.33707346354527407,
+          "greedy_choice": {
+            "index": 30,
+            "site": "roof_15",
+            "channels": [
+              1,
+              0,
+              2
+            ],
+            "delta_score_pp": 13.122055865950449,
+            "delta_joint_pp": 12.489161831175961,
+            "gained_pp": 12.491214028823116,
+            "destroyed_pp": 0.0020521976471553974
+          }
+        },
+        {
+          "step": 4,
+          "legal_sites": 43,
+          "legal_actions": 258,
+          "positive_actions": 258,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.8604651162790697,
+          "mean_destroyed_pp": 0.007059400821125641,
+          "max_destroyed_pp": 0.04720054588457415,
+          "mean_gained_pp": 2.74030429079927,
+          "old_joint_coverage": 0.46196508185703367,
+          "greedy_choice": {
+            "index": 34,
+            "site": "roof_19",
+            "channels": [
+              1,
+              0,
+              2
+            ],
+            "delta_score_pp": 9.262412281376825,
+            "delta_joint_pp": 8.815728042767798,
+            "gained_pp": 8.833684772180408,
+            "destroyed_pp": 0.01795672941260973
+          }
+        },
+        {
+          "step": 5,
+          "legal_sites": 42,
+          "legal_actions": 252,
+          "positive_actions": 252,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.9126984126984127,
+          "mean_destroyed_pp": 0.014503825434856203,
+          "max_destroyed_pp": 0.09183584471020403,
+          "mean_gained_pp": 1.9960472393096178,
+          "old_joint_coverage": 0.5501223622847117,
+          "greedy_choice": {
+            "index": 27,
+            "site": "roof_12",
+            "channels": [
+              2,
+              1,
+              0
+            ],
+            "delta_score_pp": 4.844929327443525,
+            "delta_joint_pp": 4.610262014334601,
+            "gained_pp": 4.62821874374721,
+            "destroyed_pp": 0.01795672941260973
+          }
+        },
+        {
+          "step": 6,
+          "legal_sites": 41,
+          "legal_actions": 246,
+          "positive_actions": 246,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.9390243902439024,
+          "mean_destroyed_pp": 0.021339518623672796,
+          "max_destroyed_pp": 0.14057553883014473,
+          "mean_gained_pp": 1.6982561200225295,
+          "old_joint_coverage": 0.5962249824280577,
+          "greedy_choice": {
+            "index": 39,
+            "site": "roof_24",
+            "channels": [
+              0,
+              2,
+              1
+            ],
+            "delta_score_pp": 4.774663970958459,
+            "delta_joint_pp": 4.544591689625628,
+            "gained_pp": 4.553826579037827,
+            "destroyed_pp": 0.009234889412199288
+          }
+        },
+        {
+          "step": 7,
+          "legal_sites": 40,
+          "legal_actions": 240,
+          "positive_actions": 240,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.9666666666666667,
+          "mean_destroyed_pp": 0.02438694870702997,
+          "max_destroyed_pp": 0.143140785889089,
+          "mean_gained_pp": 1.3977988470069553,
+          "old_joint_coverage": 0.6416708993243139,
+          "greedy_choice": {
+            "index": 28,
+            "site": "roof_13",
+            "channels": [
+              1,
+              0,
+              2
+            ],
+            "delta_score_pp": 4.457850727907175,
+            "delta_joint_pp": 4.242405586081995,
+            "gained_pp": 4.282936489613315,
+            "destroyed_pp": 0.0405309035313191
+          }
+        }
+      ],
+      "barcelona_nw": [
+        {
+          "step": 1,
+          "legal_sites": 47,
+          "legal_actions": 282,
+          "positive_actions": 282,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.0,
+          "mean_destroyed_pp": 0.0,
+          "max_destroyed_pp": 0.0,
+          "mean_gained_pp": 4.179708668628743,
+          "old_joint_coverage": 0.039240442401898896,
+          "greedy_choice": {
+            "index": 5,
+            "site": "road_30",
+            "channels": [
+              0,
+              1,
+              2
+            ],
+            "delta_score_pp": 14.339553557901114,
+            "delta_joint_pp": 13.656717674191539,
+            "gained_pp": 13.656717674191539,
+            "destroyed_pp": 0.0
+          }
+        },
+        {
+          "step": 2,
+          "legal_sites": 46,
+          "legal_actions": 276,
+          "positive_actions": 276,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.07246376811594203,
+          "mean_destroyed_pp": 0.00013418538613796648,
+          "max_destroyed_pp": 0.004208541656145312,
+          "mean_gained_pp": 3.209598549041221,
+          "old_joint_coverage": 0.1758076191438143,
+          "greedy_choice": {
+            "index": 7,
+            "site": "road_32",
+            "channels": [
+              1,
+              0,
+              2
+            ],
+            "delta_score_pp": 6.883953672373449,
+            "delta_joint_pp": 6.5560661919431675,
+            "gained_pp": 6.557749608605626,
+            "destroyed_pp": 0.0016834166624581251
+          }
+        },
+        {
+          "step": 3,
+          "legal_sites": 45,
+          "legal_actions": 270,
+          "positive_actions": 270,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.3074074074074074,
+          "mean_destroyed_pp": 0.0017332956746791066,
+          "max_destroyed_pp": 0.054711041529889065,
+          "mean_gained_pp": 2.8360520512432035,
+          "old_joint_coverage": 0.24136828106324595,
+          "greedy_choice": {
+            "index": 14,
+            "site": "road_39",
+            "channels": [
+              0,
+              2,
+              1
+            ],
+            "delta_score_pp": 6.622266552194334,
+            "delta_joint_pp": 6.306920525899366,
+            "gained_pp": 6.306920525899366,
+            "destroyed_pp": 0.0
+          }
+        },
+        {
+          "step": 4,
+          "legal_sites": 44,
+          "legal_actions": 264,
+          "positive_actions": 264,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.4128787878787879,
+          "mean_destroyed_pp": 0.0023529573804812426,
+          "max_destroyed_pp": 0.05639445819234719,
+          "mean_gained_pp": 2.4469608972916888,
+          "old_joint_coverage": 0.3044374863222396,
+          "greedy_choice": {
+            "index": 23,
+            "site": "roof_0",
+            "channels": [
+              0,
+              1,
+              2
+            ],
+            "delta_score_pp": 5.084138174839653,
+            "delta_joint_pp": 4.822988737942528,
+            "gained_pp": 4.822988737942528,
+            "destroyed_pp": 0.0
+          }
+        },
+        {
+          "step": 5,
+          "legal_sites": 43,
+          "legal_actions": 258,
+          "positive_actions": 258,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.5,
+          "mean_destroyed_pp": 0.0031254131058815575,
+          "max_destroyed_pp": 0.05807787485480531,
+          "mean_gained_pp": 2.1021371953260526,
+          "old_joint_coverage": 0.3526673737016649,
+          "greedy_choice": {
+            "index": 35,
+            "site": "roof_20",
+            "channels": [
+              0,
+              1,
+              2
+            ],
+            "delta_score_pp": 4.486213490901142,
+            "delta_joint_pp": 4.259885864350285,
+            "gained_pp": 4.259885864350285,
+            "destroyed_pp": 0.0
+          }
+        },
+        {
+          "step": 6,
+          "legal_sites": 42,
+          "legal_actions": 252,
+          "positive_actions": 252,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.5436507936507936,
+          "mean_destroyed_pp": 0.0036607632183613195,
+          "max_destroyed_pp": 0.054711041529889065,
+          "mean_gained_pp": 1.9265100447868997,
+          "old_joint_coverage": 0.3952662323451678,
+          "greedy_choice": {
+            "index": 30,
+            "site": "roof_15",
+            "channels": [
+              2,
+              0,
+              1
+            ],
+            "delta_score_pp": 4.14311133877317,
+            "delta_joint_pp": 3.936669865158325,
+            "gained_pp": 3.9383532818207834,
+            "destroyed_pp": 0.0016834166624581251
+          }
+        },
+        {
+          "step": 7,
+          "legal_sites": 41,
+          "legal_actions": 246,
+          "positive_actions": 246,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.5853658536585366,
+          "mean_destroyed_pp": 0.004735464757809034,
+          "max_destroyed_pp": 0.06817837482955406,
+          "mean_gained_pp": 1.7999487858117813,
+          "old_joint_coverage": 0.434632930996751,
+          "greedy_choice": {
+            "index": 42,
+            "site": "roof_5",
+            "channels": [
+              0,
+              1,
+              2
+            ],
+            "delta_score_pp": 3.883462234952062,
+            "delta_joint_pp": 3.691732740770668,
+            "gained_pp": 3.691732740770668,
+            "destroyed_pp": 0.0
+          }
+        }
+      ],
+      "berlin_east": [
+        {
+          "step": 1,
+          "legal_sites": 47,
+          "legal_actions": 282,
+          "positive_actions": 282,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.0070921985815602835,
+          "mean_destroyed_pp": 3.1918516368629116e-06,
+          "max_destroyed_pp": 0.00045005108079767056,
+          "mean_gained_pp": 6.886528429487385,
+          "old_joint_coverage": 0.1856865754263109,
+          "greedy_choice": {
+            "index": 31,
+            "site": "roof_16",
+            "channels": [
+              0,
+              1,
+              2
+            ],
+            "delta_score_pp": 17.516527450865674,
+            "delta_joint_pp": 16.634788048443497,
+            "gained_pp": 16.634788048443497,
+            "destroyed_pp": 0.0
+          }
+        },
+        {
+          "step": 2,
+          "legal_sites": 46,
+          "legal_actions": 276,
+          "positive_actions": 276,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.5652173913043478,
+          "mean_destroyed_pp": 0.0075660761409463454,
+          "max_destroyed_pp": 0.11701328100739435,
+          "mean_gained_pp": 4.968847659861568,
+          "old_joint_coverage": 0.3520344559107459,
+          "greedy_choice": {
+            "index": 23,
+            "site": "roof_0",
+            "channels": [
+              2,
+              1,
+              0
+            ],
+            "delta_score_pp": 16.255567281886492,
+            "delta_joint_pp": 15.46555534053115,
+            "gained_pp": 15.466905493773544,
+            "destroyed_pp": 0.0013501532423930117
+          }
+        },
+        {
+          "step": 3,
+          "legal_sites": 45,
+          "legal_actions": 270,
+          "positive_actions": 270,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.7037037037037037,
+          "mean_destroyed_pp": 0.012124709487860206,
+          "max_destroyed_pp": 0.2137742633788935,
+          "mean_gained_pp": 3.491926333638868,
+          "old_joint_coverage": 0.5066900093160573,
+          "greedy_choice": {
+            "index": 43,
+            "site": "roof_6",
+            "channels": [
+              0,
+              2,
+              1
+            ],
+            "delta_score_pp": 7.575334687987101,
+            "delta_joint_pp": 7.2066679568130985,
+            "gained_pp": 7.2066679568130985,
+            "destroyed_pp": 0.0
+          }
+        },
+        {
+          "step": 4,
+          "legal_sites": 44,
+          "legal_actions": 264,
+          "positive_actions": 264,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.8446969696969697,
+          "mean_destroyed_pp": 0.01547221064136234,
+          "max_destroyed_pp": 0.2425775325499444,
+          "mean_gained_pp": 3.0575345301691743,
+          "old_joint_coverage": 0.5787566888841884,
+          "greedy_choice": {
+            "index": 40,
+            "site": "roof_25",
+            "channels": [
+              1,
+              2,
+              0
+            ],
+            "delta_score_pp": 7.377556785195116,
+            "delta_joint_pp": 7.019896758282065,
+            "gained_pp": 7.053200538261093,
+            "destroyed_pp": 0.03330377997902762
+          }
+        },
+        {
+          "step": 5,
+          "legal_sites": 43,
+          "legal_actions": 258,
+          "positive_actions": 258,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.8798449612403101,
+          "mean_destroyed_pp": 0.03339099918073259,
+          "max_destroyed_pp": 0.4950561888774376,
+          "mean_gained_pp": 2.2419660910583117,
+          "old_joint_coverage": 0.648955656467009,
+          "greedy_choice": {
+            "index": 36,
+            "site": "roof_21",
+            "channels": [
+              0,
+              2,
+              1
+            ],
+            "delta_score_pp": 5.822268782506801,
+            "delta_joint_pp": 5.541478957861718,
+            "gained_pp": 5.549579877316075,
+            "destroyed_pp": 0.00810091945435807
+          }
+        },
+        {
+          "step": 6,
+          "legal_sites": 42,
+          "legal_actions": 252,
+          "positive_actions": 252,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.8968253968253969,
+          "mean_destroyed_pp": 0.03831149121139535,
+          "max_destroyed_pp": 0.50810767022057,
+          "mean_gained_pp": 1.8517137409381679,
+          "old_joint_coverage": 0.7043704460456262,
+          "greedy_choice": {
+            "index": 32,
+            "site": "roof_17",
+            "channels": [
+              0,
+              1,
+              2
+            ],
+            "delta_score_pp": 5.1045425477220245,
+            "delta_joint_pp": 4.859201519372449,
+            "gained_pp": 4.859201519372449,
+            "destroyed_pp": 0.0
+          }
+        },
+        {
+          "step": 7,
+          "legal_sites": 41,
+          "legal_actions": 246,
+          "positive_actions": 246,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.9227642276422764,
+          "mean_destroyed_pp": 0.040830243988790295,
+          "max_destroyed_pp": 0.5085577213013677,
+          "mean_gained_pp": 1.5540922431281314,
+          "old_joint_coverage": 0.7529624612393506,
+          "greedy_choice": {
+            "index": 35,
+            "site": "roof_20",
+            "channels": [
+              0,
+              2,
+              1
+            ],
+            "delta_score_pp": 3.6428339732631154,
+            "delta_joint_pp": 3.467193526465254,
+            "gained_pp": 3.4775447013236,
+            "destroyed_pp": 0.010351174858346423
+          }
+        }
+      ]
+    },
+    "10.0": {
+      "amsterdam_west": [
+        {
+          "step": 1,
+          "legal_sites": 46,
+          "legal_actions": 276,
+          "positive_actions": 276,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.8188405797101449,
+          "mean_destroyed_pp": 0.06864824194696453,
+          "max_destroyed_pp": 0.9306716329849728,
+          "mean_gained_pp": 6.427014594471245,
+          "old_joint_coverage": 0.041690395201961904,
+          "greedy_choice": {
+            "index": 35,
+            "site": "roof_20",
+            "channels": [
+              0,
+              2,
+              1
+            ],
+            "delta_score_pp": 16.99910036785643,
+            "delta_joint_pp": 16.1405344948772,
+            "gained_pp": 16.166186965466643,
+            "destroyed_pp": 0.02565247058944247
+          }
+        },
+        {
+          "step": 2,
+          "legal_sites": 45,
+          "legal_actions": 270,
+          "positive_actions": 270,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 1.0,
+          "mean_destroyed_pp": 0.4033936508425126,
+          "max_destroyed_pp": 2.342583614227886,
+          "mean_gained_pp": 4.820232236566704,
+          "old_joint_coverage": 0.20309574015073392,
+          "greedy_choice": {
+            "index": 38,
+            "site": "roof_23",
+            "channels": [
+              1,
+              2,
+              0
+            ],
+            "delta_score_pp": 13.408615895296874,
+            "delta_joint_pp": 12.723625412363464,
+            "gained_pp": 13.365963275923104,
+            "destroyed_pp": 0.6423378635596394
+          }
+        },
+        {
+          "step": 3,
+          "legal_sites": 44,
+          "legal_actions": 264,
+          "positive_actions": 264,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 1.0,
+          "mean_destroyed_pp": 0.5855098677280881,
+          "max_destroyed_pp": 2.6139867530641876,
+          "mean_gained_pp": 3.7534189690536364,
+          "old_joint_coverage": 0.33033199427436855,
+          "greedy_choice": {
+            "index": 30,
+            "site": "roof_15",
+            "channels": [
+              2,
+              1,
+              0
+            ],
+            "delta_score_pp": 12.839878689466582,
+            "delta_joint_pp": 12.206984654692093,
+            "gained_pp": 12.489161831175961,
+            "destroyed_pp": 0.28217717648386714
+          }
+        },
+        {
+          "step": 4,
+          "legal_sites": 43,
+          "legal_actions": 258,
+          "positive_actions": 254,
+          "negative_actions": 4,
+          "zero_actions": 0,
+          "positive_fraction": 0.9844961240310077,
+          "negative_fraction": 0.015503875968992248,
+          "destructive_fraction": 1.0,
+          "mean_destroyed_pp": 0.7847508351668885,
+          "max_destroyed_pp": 2.7330142165992006,
+          "mean_gained_pp": 2.753170297366223,
+          "old_joint_coverage": 0.4524018408212895,
+          "greedy_choice": {
+            "index": 34,
+            "site": "roof_19",
+            "channels": [
+              2,
+              1,
+              0
+            ],
+            "delta_score_pp": 7.861274337781476,
+            "delta_joint_pp": 7.414590099172451,
+            "gained_pp": 8.872163478064573,
+            "destroyed_pp": 1.457573378892121
+          }
+        },
+        {
+          "step": 5,
+          "legal_sites": 42,
+          "legal_actions": 252,
+          "positive_actions": 210,
+          "negative_actions": 42,
+          "zero_actions": 0,
+          "positive_fraction": 0.8333333333333334,
+          "negative_fraction": 0.16666666666666666,
+          "destructive_fraction": 1.0,
+          "mean_destroyed_pp": 0.8508965212725352,
+          "max_destroyed_pp": 2.9905650213172033,
+          "mean_gained_pp": 2.021732284464888,
+          "old_joint_coverage": 0.526547741813014,
+          "greedy_choice": {
+            "index": 39,
+            "site": "roof_24",
+            "channels": [
+              1,
+              2,
+              0
+            ],
+            "delta_score_pp": 4.233861825532415,
+            "delta_joint_pp": 4.001785411953025,
+            "gained_pp": 4.581531247274425,
+            "destroyed_pp": 0.5797458353213998
+          }
+        },
+        {
+          "step": 6,
+          "legal_sites": 41,
+          "legal_actions": 246,
+          "positive_actions": 197,
+          "negative_actions": 49,
+          "zero_actions": 0,
+          "positive_fraction": 0.8008130081300813,
+          "negative_fraction": 0.1991869918699187,
+          "destructive_fraction": 1.0,
+          "mean_destroyed_pp": 0.8976821386936071,
+          "max_destroyed_pp": 2.990051971905414,
+          "mean_gained_pp": 1.7428079961795753,
+          "old_joint_coverage": 0.5665655959325443,
+          "greedy_choice": {
+            "index": 37,
+            "site": "roof_22",
+            "channels": [
+              1,
+              2,
+              0
+            ],
+            "delta_score_pp": 3.6276907059633157,
+            "delta_joint_pp": 3.4220395766316254,
+            "gained_pp": 4.097212602545751,
+            "destroyed_pp": 0.6751730259141258
+          }
+        },
+        {
+          "step": 7,
+          "legal_sites": 40,
+          "legal_actions": 240,
+          "positive_actions": 179,
+          "negative_actions": 61,
+          "zero_actions": 0,
+          "positive_fraction": 0.7458333333333333,
+          "negative_fraction": 0.25416666666666665,
+          "destructive_fraction": 1.0,
+          "mean_destroyed_pp": 0.9277771792201307,
+          "max_destroyed_pp": 3.19270648956201,
+          "mean_gained_pp": 1.4893482391289108,
+          "old_joint_coverage": 0.6007859916988605,
+          "greedy_choice": {
+            "index": 28,
+            "site": "roof_13",
+            "channels": [
+              1,
+              0,
+              2
+            ],
+            "delta_score_pp": 3.2221968720843153,
+            "delta_joint_pp": 3.006982602494446,
+            "gained_pp": 4.499443341388209,
+            "destroyed_pp": 1.492460738893763
+          }
+        }
+      ],
+      "barcelona_nw": [
+        {
+          "step": 1,
+          "legal_sites": 47,
+          "legal_actions": 282,
+          "positive_actions": 282,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.5319148936170213,
+          "mean_destroyed_pp": 0.04712372742356184,
+          "max_destroyed_pp": 0.5041832904062085,
+          "mean_gained_pp": 4.178616238666935,
+          "old_joint_coverage": 0.039240442401898896,
+          "greedy_choice": {
+            "index": 5,
+            "site": "road_30",
+            "channels": [
+              1,
+              0,
+              2
+            ],
+            "delta_score_pp": 14.337870141238657,
+            "delta_joint_pp": 13.655034257529081,
+            "gained_pp": 13.656717674191539,
+            "destroyed_pp": 0.0016834166624581251
+          }
+        },
+        {
+          "step": 2,
+          "legal_sites": 46,
+          "legal_actions": 276,
+          "positive_actions": 273,
+          "negative_actions": 3,
+          "zero_actions": 0,
+          "positive_fraction": 0.9891304347826086,
+          "negative_fraction": 0.010869565217391304,
+          "destructive_fraction": 0.8913043478260869,
+          "mean_destroyed_pp": 0.2631985355738877,
+          "max_destroyed_pp": 2.8028887429927782,
+          "mean_gained_pp": 3.2089154234390636,
+          "old_joint_coverage": 0.1757907849771897,
+          "greedy_choice": {
+            "index": 14,
+            "site": "road_39",
+            "channels": [
+              0,
+              2,
+              1
+            ],
+            "delta_score_pp": 6.631651600087543,
+            "delta_joint_pp": 6.314495900880427,
+            "gained_pp": 6.343113984142215,
+            "destroyed_pp": 0.028618083261788125
+          }
+        },
+        {
+          "step": 3,
+          "legal_sites": 45,
+          "legal_actions": 270,
+          "positive_actions": 264,
+          "negative_actions": 6,
+          "zero_actions": 0,
+          "positive_fraction": 0.9777777777777777,
+          "negative_fraction": 0.022222222222222223,
+          "destructive_fraction": 0.9,
+          "mean_destroyed_pp": 0.34872287906646443,
+          "max_destroyed_pp": 2.9291449926771373,
+          "mean_gained_pp": 2.8343998089633833,
+          "old_joint_coverage": 0.238935743985994,
+          "greedy_choice": {
+            "index": 7,
+            "site": "road_32",
+            "channels": [
+              1,
+              2,
+              0
+            ],
+            "delta_score_pp": 6.50169183374577,
+            "delta_joint_pp": 6.175614026227632,
+            "gained_pp": 6.528289817012609,
+            "destroyed_pp": 0.3526757907849772
+          }
+        },
+        {
+          "step": 4,
+          "legal_sites": 44,
+          "legal_actions": 264,
+          "positive_actions": 257,
+          "negative_actions": 7,
+          "zero_actions": 0,
+          "positive_fraction": 0.9734848484848485,
+          "negative_fraction": 0.026515151515151516,
+          "destructive_fraction": 0.9166666666666666,
+          "mean_destroyed_pp": 0.41725777547200704,
+          "max_destroyed_pp": 2.9182027843711595,
+          "mean_gained_pp": 2.4508251037214217,
+          "old_joint_coverage": 0.3006918842482703,
+          "greedy_choice": {
+            "index": 23,
+            "site": "roof_0",
+            "channels": [
+              2,
+              0,
+              1
+            ],
+            "delta_score_pp": 4.994075383398139,
+            "delta_joint_pp": 4.732925946501019,
+            "gained_pp": 4.820463612948841,
+            "destroyed_pp": 0.0875376664478225
+          }
+        },
+        {
+          "step": 5,
+          "legal_sites": 43,
+          "legal_actions": 258,
+          "positive_actions": 246,
+          "negative_actions": 12,
+          "zero_actions": 0,
+          "positive_fraction": 0.9534883720930233,
+          "negative_fraction": 0.046511627906976744,
+          "destructive_fraction": 0.9573643410852714,
+          "mean_destroyed_pp": 0.5003401415140075,
+          "max_destroyed_pp": 2.905577159402724,
+          "mean_gained_pp": 2.1075397883358016,
+          "old_joint_coverage": 0.34802114371328047,
+          "greedy_choice": {
+            "index": 35,
+            "site": "roof_20",
+            "channels": [
+              2,
+              1,
+              0
+            ],
+            "delta_score_pp": 4.376791407841363,
+            "delta_joint_pp": 4.150463781290507,
+            "gained_pp": 4.26409440600643,
+            "destroyed_pp": 0.11363062471592345
+          }
+        },
+        {
+          "step": 6,
+          "legal_sites": 42,
+          "legal_actions": 252,
+          "positive_actions": 234,
+          "negative_actions": 18,
+          "zero_actions": 0,
+          "positive_fraction": 0.9285714285714286,
+          "negative_fraction": 0.07142857142857142,
+          "destructive_fraction": 0.9603174603174603,
+          "mean_destroyed_pp": 0.5390473839037043,
+          "max_destroyed_pp": 2.904735451071495,
+          "mean_gained_pp": 1.9326024098510335,
+          "old_joint_coverage": 0.38952578152618555,
+          "greedy_choice": {
+            "index": 42,
+            "site": "roof_5",
+            "channels": [
+              0,
+              1,
+              2
+            ],
+            "delta_score_pp": 3.7461196043489906,
+            "delta_joint_pp": 3.5520091577866437,
+            "gained_pp": 3.692574449101897,
+            "destroyed_pp": 0.14056529131525344
+          }
+        },
+        {
+          "step": 7,
+          "legal_sites": 41,
+          "legal_actions": 246,
+          "positive_actions": 228,
+          "negative_actions": 18,
+          "zero_actions": 0,
+          "positive_fraction": 0.926829268292683,
+          "negative_fraction": 0.07317073170731707,
+          "destructive_fraction": 0.959349593495935,
+          "mean_destroyed_pp": 0.5602971791548127,
+          "max_destroyed_pp": 2.904735451071495,
+          "mean_gained_pp": 1.8213131224792376,
+          "old_joint_coverage": 0.425045873104052,
+          "greedy_choice": {
+            "index": 28,
+            "site": "roof_13",
+            "channels": [
+              2,
+              0,
+              1
+            ],
+            "delta_score_pp": 3.6006061502425246,
+            "delta_joint_pp": 3.419860949783681,
+            "gained_pp": 3.4720468663198827,
+            "destroyed_pp": 0.05218591653620187
+          }
+        }
+      ],
+      "berlin_east": [
+        {
+          "step": 1,
+          "legal_sites": 47,
+          "legal_actions": 282,
+          "positive_actions": 275,
+          "negative_actions": 7,
+          "zero_actions": 0,
+          "positive_fraction": 0.975177304964539,
+          "negative_fraction": 0.024822695035460994,
+          "destructive_fraction": 0.900709219858156,
+          "mean_destroyed_pp": 0.7440238084043814,
+          "max_destroyed_pp": 9.779159934652583,
+          "mean_gained_pp": 6.884067511875363,
+          "old_joint_coverage": 0.18567307389388696,
+          "greedy_choice": {
+            "index": 31,
+            "site": "roof_16",
+            "channels": [
+              0,
+              2,
+              1
+            ],
+            "delta_score_pp": 17.348208346647343,
+            "delta_joint_pp": 16.46646894422517,
+            "gained_pp": 16.6343379973627,
+            "destroyed_pp": 0.16786905313753112
+          }
+        },
+        {
+          "step": 2,
+          "legal_sites": 46,
+          "legal_actions": 276,
+          "positive_actions": 255,
+          "negative_actions": 21,
+          "zero_actions": 0,
+          "positive_fraction": 0.9239130434782609,
+          "negative_fraction": 0.07608695652173914,
+          "destructive_fraction": 0.967391304347826,
+          "mean_destroyed_pp": 1.1562888474798412,
+          "max_destroyed_pp": 8.192279823759996,
+          "mean_gained_pp": 4.975833235333079,
+          "old_joint_coverage": 0.35033776333613864,
+          "greedy_choice": {
+            "index": 23,
+            "site": "roof_0",
+            "channels": [
+              2,
+              1,
+              0
+            ],
+            "delta_score_pp": 15.616944798234606,
+            "delta_joint_pp": 14.826932856879257,
+            "gained_pp": 15.463305085127162,
+            "destroyed_pp": 0.6363722282479062
+          }
+        },
+        {
+          "step": 3,
+          "legal_sites": 45,
+          "legal_actions": 270,
+          "positive_actions": 238,
+          "negative_actions": 32,
+          "zero_actions": 0,
+          "positive_fraction": 0.8814814814814815,
+          "negative_fraction": 0.11851851851851852,
+          "destructive_fraction": 0.9962962962962963,
+          "mean_destroyed_pp": 1.4589755937298883,
+          "max_destroyed_pp": 8.018110055491299,
+          "mean_gained_pp": 3.52304319873639,
+          "old_joint_coverage": 0.4986070919049312,
+          "greedy_choice": {
+            "index": 43,
+            "site": "roof_6",
+            "channels": [
+              1,
+              2,
+              0
+            ],
+            "delta_score_pp": 7.347608841103471,
+            "delta_joint_pp": 6.978942109929477,
+            "gained_pp": 7.209368263297884,
+            "destroyed_pp": 0.23042615336840733
+          }
+        },
+        {
+          "step": 4,
+          "legal_sites": 44,
+          "legal_actions": 264,
+          "positive_actions": 225,
+          "negative_actions": 39,
+          "zero_actions": 0,
+          "positive_fraction": 0.8522727272727273,
+          "negative_fraction": 0.14772727272727273,
+          "destructive_fraction": 1.0,
+          "mean_destroyed_pp": 1.5588848879802404,
+          "max_destroyed_pp": 7.998757859016998,
+          "mean_gained_pp": 3.0958843374177514,
+          "old_joint_coverage": 0.568396513004226,
+          "greedy_choice": {
+            "index": 36,
+            "site": "roof_21",
+            "channels": [
+              1,
+              2,
+              0
+            ],
+            "delta_score_pp": 6.600476086535812,
+            "delta_joint_pp": 6.2530097166028344,
+            "gained_pp": 6.856528215952511,
+            "destroyed_pp": 0.6035184993496762
+          }
+        },
+        {
+          "step": 5,
+          "legal_sites": 43,
+          "legal_actions": 258,
+          "positive_actions": 211,
+          "negative_actions": 47,
+          "zero_actions": 0,
+          "positive_fraction": 0.8178294573643411,
+          "negative_fraction": 0.1821705426356589,
+          "destructive_fraction": 1.0,
+          "mean_destroyed_pp": 1.6604756732912442,
+          "max_destroyed_pp": 7.816937222374739,
+          "mean_gained_pp": 2.606713303820449,
+          "old_joint_coverage": 0.6309266101702543,
+          "greedy_choice": {
+            "index": 30,
+            "site": "roof_15",
+            "channels": [
+              1,
+              2,
+              0
+            ],
+            "delta_score_pp": 5.1231144284876295,
+            "delta_joint_pp": 4.839849322898149,
+            "gained_pp": 5.623388254566893,
+            "destroyed_pp": 0.7835389316687444
+          }
+        },
+        {
+          "step": 6,
+          "legal_sites": 42,
+          "legal_actions": 252,
+          "positive_actions": 160,
+          "negative_actions": 92,
+          "zero_actions": 0,
+          "positive_fraction": 0.6349206349206349,
+          "negative_fraction": 0.36507936507936506,
+          "destructive_fraction": 1.0,
+          "mean_destroyed_pp": 1.6722683738890078,
+          "max_destroyed_pp": 7.744028947285517,
+          "mean_gained_pp": 1.89710460708719,
+          "old_joint_coverage": 0.6793251033992358,
+          "greedy_choice": {
+            "index": 32,
+            "site": "roof_17",
+            "channels": [
+              1,
+              2,
+              0
+            ],
+            "delta_score_pp": 4.742633971098586,
+            "delta_joint_pp": 4.497810501491919,
+            "gained_pp": 4.87630346044276,
+            "destroyed_pp": 0.3784929589508409
+          }
+        },
+        {
+          "step": 7,
+          "legal_sites": 41,
+          "legal_actions": 246,
+          "positive_actions": 146,
+          "negative_actions": 100,
+          "zero_actions": 0,
+          "positive_fraction": 0.5934959349593496,
+          "negative_fraction": 0.4065040650406504,
+          "destructive_fraction": 1.0,
+          "mean_destroyed_pp": 1.7426892586454905,
+          "max_destroyed_pp": 7.735027925669564,
+          "mean_gained_pp": 1.6044613746587069,
+          "old_joint_coverage": 0.724303208414155,
+          "greedy_choice": {
+            "index": 35,
+            "site": "roof_20",
+            "channels": [
+              0,
+              1,
+              2
+            ],
+            "delta_score_pp": 2.7881869708283213,
+            "delta_joint_pp": 2.611646421868882,
+            "gained_pp": 3.5139988388682117,
+            "destroyed_pp": 0.9023524169993294
+          }
+        }
+      ]
+    },
+    "20.0": {
+      "amsterdam_west": [
+        {
+          "step": 1,
+          "legal_sites": 46,
+          "legal_actions": 276,
+          "positive_actions": 276,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.8478260869565217,
+          "mean_destroyed_pp": 0.1338687189832818,
+          "max_destroyed_pp": 1.3606070400640287,
+          "mean_gained_pp": 6.389238543216271,
+          "old_joint_coverage": 0.041305608143120266,
+          "greedy_choice": {
+            "index": 35,
+            "site": "roof_20",
+            "channels": [
+              0,
+              2,
+              1
+            ],
+            "delta_score_pp": 16.914960264323057,
+            "delta_joint_pp": 16.05639439134383,
+            "gained_pp": 16.113342876052393,
+            "destroyed_pp": 0.05694848470856228
+          }
+        },
+        {
+          "step": 2,
+          "legal_sites": 45,
+          "legal_actions": 270,
+          "positive_actions": 260,
+          "negative_actions": 10,
+          "zero_actions": 0,
+          "positive_fraction": 0.9629629629629629,
+          "negative_fraction": 0.037037037037037035,
+          "destructive_fraction": 1.0,
+          "mean_destroyed_pp": 0.773423888454697,
+          "max_destroyed_pp": 4.10644749195795,
+          "mean_gained_pp": 4.794640571833473,
+          "old_joint_coverage": 0.20186955205655857,
+          "greedy_choice": {
+            "index": 30,
+            "site": "roof_15",
+            "channels": [
+              1,
+              0,
+              2
+            ],
+            "delta_score_pp": 12.976140893629465,
+            "delta_joint_pp": 12.324986019403529,
+            "gained_pp": 12.65949423588986,
+            "destroyed_pp": 0.3345082164863298
+          }
+        },
+        {
+          "step": 3,
+          "legal_sites": 44,
+          "legal_actions": 264,
+          "positive_actions": 230,
+          "negative_actions": 34,
+          "zero_actions": 0,
+          "positive_fraction": 0.8712121212121212,
+          "negative_fraction": 0.12878787878787878,
+          "destructive_fraction": 1.0,
+          "mean_destroyed_pp": 1.1263572294647697,
+          "max_destroyed_pp": 4.2567709696120835,
+          "mean_gained_pp": 3.8239632631746034,
+          "old_joint_coverage": 0.3251194122505939,
+          "greedy_choice": {
+            "index": 38,
+            "site": "roof_23",
+            "channels": [
+              1,
+              2,
+              0
+            ],
+            "delta_score_pp": 12.47199660874339,
+            "delta_joint_pp": 11.805266965261424,
+            "gained_pp": 13.133551892382755,
+            "destroyed_pp": 1.328284927121331
+          }
+        },
+        {
+          "step": 4,
+          "legal_sites": 43,
+          "legal_actions": 258,
+          "positive_actions": 216,
+          "negative_actions": 42,
+          "zero_actions": 0,
+          "positive_fraction": 0.8372093023255814,
+          "negative_fraction": 0.16279069767441862,
+          "destructive_fraction": 1.0,
+          "mean_destroyed_pp": 1.4480958847193082,
+          "max_destroyed_pp": 4.6261665461000545,
+          "mean_gained_pp": 2.7413860694039722,
+          "old_joint_coverage": 0.4431720819032081,
+          "greedy_choice": {
+            "index": 32,
+            "site": "roof_17",
+            "channels": [
+              1,
+              2,
+              0
+            ],
+            "delta_score_pp": 6.878553841970531,
+            "delta_joint_pp": 6.502901294423666,
+            "gained_pp": 7.398172517995208,
+            "destroyed_pp": 0.8952712235715422
+          }
+        },
+        {
+          "step": 5,
+          "legal_sites": 42,
+          "legal_actions": 252,
+          "positive_actions": 188,
+          "negative_actions": 64,
+          "zero_actions": 0,
+          "positive_fraction": 0.746031746031746,
+          "negative_fraction": 0.25396825396825395,
+          "destructive_fraction": 1.0,
+          "mean_destroyed_pp": 1.62707106035668,
+          "max_destroyed_pp": 5.763084042624145,
+          "mean_gained_pp": 2.1986447514760146,
+          "old_joint_coverage": 0.5082010948474448,
+          "greedy_choice": {
+            "index": 39,
+            "site": "roof_24",
+            "channels": [
+              1,
+              0,
+              2
+            ],
+            "delta_score_pp": 3.934087054224189,
+            "delta_joint_pp": 3.698573209585815,
+            "gained_pp": 4.62821874374721,
+            "destroyed_pp": 0.9296455341613951
+          }
+        },
+        {
+          "step": 6,
+          "legal_sites": 41,
+          "legal_actions": 246,
+          "positive_actions": 160,
+          "negative_actions": 86,
+          "zero_actions": 0,
+          "positive_fraction": 0.6504065040650406,
+          "negative_fraction": 0.34959349593495936,
+          "destructive_fraction": 1.0,
+          "mean_destroyed_pp": 1.7107736914434915,
+          "max_destroyed_pp": 5.767188437918456,
+          "mean_gained_pp": 1.9159809427587429,
+          "old_joint_coverage": 0.5451868269433029,
+          "greedy_choice": {
+            "index": 37,
+            "site": "roof_22",
+            "channels": [
+              1,
+              2,
+              0
+            ],
+            "delta_score_pp": 2.7406539254509976,
+            "delta_joint_pp": 2.550881675414159,
+            "gained_pp": 3.7765567201777204,
+            "destroyed_pp": 1.2256750447635612
+          }
+        },
+        {
+          "step": 7,
+          "legal_sites": 40,
+          "legal_actions": 240,
+          "positive_actions": 133,
+          "negative_actions": 107,
+          "zero_actions": 0,
+          "positive_fraction": 0.5541666666666667,
+          "negative_fraction": 0.44583333333333336,
+          "destructive_fraction": 1.0,
+          "mean_destroyed_pp": 1.7375914724347103,
+          "max_destroyed_pp": 6.124270828523495,
+          "mean_gained_pp": 1.6976976052563622,
+          "old_joint_coverage": 0.5706956436974445,
+          "greedy_choice": {
+            "index": 40,
+            "site": "roof_25",
+            "channels": [
+              2,
+              1,
+              0
+            ],
+            "delta_score_pp": 2.3431636623958862,
+            "delta_joint_pp": 2.166094616572522,
+            "gained_pp": 3.525675557812973,
+            "destroyed_pp": 1.359580941240451
+          }
+        }
+      ],
+      "barcelona_nw": [
+        {
+          "step": 1,
+          "legal_sites": 47,
+          "legal_actions": 282,
+          "positive_actions": 282,
+          "negative_actions": 0,
+          "zero_actions": 0,
+          "positive_fraction": 1.0,
+          "negative_fraction": 0.0,
+          "destructive_fraction": 0.5815602836879432,
+          "mean_destroyed_pp": 0.08744215344569724,
+          "max_destroyed_pp": 0.8711681228220797,
+          "mean_gained_pp": 4.155937870224813,
+          "old_joint_coverage": 0.03887009073615811,
+          "greedy_choice": {
+            "index": 5,
+            "site": "road_30",
+            "channels": [
+              1,
+              2,
+              0
+            ],
+            "delta_score_pp": 14.312618891301781,
+            "delta_joint_pp": 13.62978300759221,
+            "gained_pp": 13.634833257579583,
+            "destroyed_pp": 0.005050249987374375
+          }
+        },
+        {
+          "step": 2,
+          "legal_sites": 46,
+          "legal_actions": 276,
+          "positive_actions": 269,
+          "negative_actions": 7,
+          "zero_actions": 0,
+          "positive_fraction": 0.9746376811594203,
+          "negative_fraction": 0.025362318840579712,
+          "destructive_fraction": 0.9239130434782609,
+          "mean_destroyed_pp": 0.4877028852541728,
+          "max_destroyed_pp": 4.21948386445129,
+          "mean_gained_pp": 3.19439900439323,
+          "old_joint_coverage": 0.17516792081208019,
+          "greedy_choice": {
+            "index": 14,
+            "site": "road_39",
+            "channels": [
+              2,
+              0,
+              1
+            ],
+            "delta_score_pp": 6.534013433664968,
+            "delta_joint_pp": 6.2168577344578555,
+            "gained_pp": 6.2968200259246165,
+            "destroyed_pp": 0.07996229146676094
+          }
+        },
+        {
+          "step": 3,
+          "legal_sites": 45,
+          "legal_actions": 270,
+          "positive_actions": 253,
+          "negative_actions": 17,
+          "zero_actions": 0,
+          "positive_fraction": 0.937037037037037,
+          "negative_fraction": 0.06296296296296296,
+          "destructive_fraction": 0.9259259259259259,
+          "mean_destroyed_pp": 0.6462262474585084,
+          "max_destroyed_pp": 4.734609363163477,
+          "mean_gained_pp": 2.82444271114877,
+          "old_joint_coverage": 0.23733649815665875,
+          "greedy_choice": {
+            "index": 7,
+            "site": "road_32",
+            "channels": [
+              1,
+              0,
+              2
+            ],
+            "delta_score_pp": 5.893978418598392,
+            "delta_joint_pp": 5.5679006110802485,
+            "gained_pp": 6.481995858795011,
+            "destroyed_pp": 0.9140952477147619
+          }
+        },
+        {
+          "step": 4,
+          "legal_sites": 44,
+          "legal_actions": 264,
+          "positive_actions": 240,
+          "negative_actions": 24,
+          "zero_actions": 0,
+          "positive_fraction": 0.9090909090909091,
+          "negative_fraction": 0.09090909090909091,
+          "destructive_fraction": 0.946969696969697,
+          "mean_destroyed_pp": 0.7625303588891286,
+          "max_destroyed_pp": 4.669797821658839,
+          "mean_gained_pp": 2.444346500202265,
+          "old_joint_coverage": 0.29301550426746126,
+          "greedy_choice": {
+            "index": 23,
+            "site": "roof_0",
+            "channels": [
+              0,
+              2,
+              1
+            ],
+            "delta_score_pp": 4.896437216975569,
+            "delta_joint_pp": 4.635287780078447,
+            "gained_pp": 4.819621904617612,
+            "destroyed_pp": 0.1843341245391647
+          }
+        },
+        {
+          "step": 5,
+          "legal_sites": 43,
+          "legal_actions": 258,
+          "positive_actions": 217,
+          "negative_actions": 41,
+          "zero_actions": 0,
+          "positive_fraction": 0.8410852713178295,
+          "negative_fraction": 0.15891472868217055,
+          "destructive_fraction": 0.9767441860465116,
+          "mean_destroyed_pp": 0.9063241266101587,
+          "max_destroyed_pp": 4.652121946703028,
+          "mean_gained_pp": 2.1016152056632746,
+          "old_joint_coverage": 0.3393683820682457,
+          "greedy_choice": {
+            "index": 42,
+            "site": "roof_5",
+            "channels": [
+              2,
+              1,
+              0
+            ],
+            "delta_score_pp": 4.330413278790635,
+            "delta_joint_pp": 4.109220073060283,
+            "gained_pp": 4.158039156271569,
+            "destroyed_pp": 0.04881908321128563
+          }
+        },
+        {
+          "step": 6,
+          "legal_sites": 42,
+          "legal_actions": 252,
+          "positive_actions": 207,
+          "negative_actions": 45,
+          "zero_actions": 0,
+          "positive_fraction": 0.8214285714285714,
+          "negative_fraction": 0.17857142857142858,
+          "destructive_fraction": 0.9761904761904762,
+          "mean_destroyed_pp": 0.965806868286541,
+          "max_destroyed_pp": 4.652121946703028,
+          "mean_gained_pp": 1.9660636561298146,
+          "old_joint_coverage": 0.38046058279884853,
+          "greedy_choice": {
+            "index": 39,
+            "site": "roof_24",
+            "channels": [
+              0,
+              2,
+              1
+            ],
+            "delta_score_pp": 4.071566130618709,
+            "delta_joint_pp": 3.8609161153477096,
+            "gained_pp": 3.9694964900762586,
+            "destroyed_pp": 0.10858037472854906
+          }
+        },
+        {
+          "step": 7,
+          "legal_sites": 41,
+          "legal_actions": 246,
+          "positive_actions": 200,
+          "negative_actions": 46,
+          "zero_actions": 0,
+          "positive_fraction": 0.8130081300813008,
+          "negative_fraction": 0.18699186991869918,
+          "destructive_fraction": 0.975609756097561,
+          "mean_destroyed_pp": 1.0481663828809393,
+          "max_destroyed_pp": 4.658013905021632,
+          "mean_gained_pp": 1.7778385450133978,
+          "old_joint_coverage": 0.41906974395232566,
+          "greedy_choice": {
+            "index": 30,
+            "site": "roof_15",
+            "channels": [
+              2,
+              0,
+              1
+            ],
+            "delta_score_pp": 3.0606923411756415,
+            "delta_joint_pp": 2.856758076191438,
+            "gained_pp": 3.9341447401646383,
+            "destroyed_pp": 1.0773866639732
+          }
+        }
+      ],
+      "berlin_east": [
+        {
+          "step": 1,
+          "legal_sites": 47,
+          "legal_actions": 282,
+          "positive_actions": 263,
+          "negative_actions": 19,
+          "zero_actions": 0,
+          "positive_fraction": 0.9326241134751773,
+          "negative_fraction": 0.0673758865248227,
+          "destructive_fraction": 0.9148936170212766,
+          "mean_destroyed_pp": 1.4602497809033241,
+          "max_destroyed_pp": 13.173445186028614,
+          "mean_gained_pp": 6.841421182155239,
+          "old_joint_coverage": 0.1853760401805605,
+          "greedy_choice": {
+            "index": 31,
+            "site": "roof_16",
+            "channels": [
+              0,
+              2,
+              1
+            ],
+            "delta_score_pp": 16.65557973329973,
+            "delta_joint_pp": 15.773840330877555,
+            "gained_pp": 16.596983757656496,
+            "destroyed_pp": 0.8231434267789394
+          }
+        },
+        {
+          "step": 2,
+          "legal_sites": 46,
+          "legal_actions": 276,
+          "positive_actions": 228,
+          "negative_actions": 48,
+          "zero_actions": 0,
+          "positive_fraction": 0.8260869565217391,
+          "negative_fraction": 0.17391304347826086,
+          "destructive_fraction": 0.9963768115942029,
+          "mean_destroyed_pp": 2.19024859321533,
+          "max_destroyed_pp": 12.31654792818985,
+          "mean_gained_pp": 4.951295667710459,
+          "old_joint_coverage": 0.34311444348933606,
+          "greedy_choice": {
+            "index": 23,
+            "site": "roof_0",
+            "channels": [
+              0,
+              2,
+              1
+            ],
+            "delta_score_pp": 15.07058278614623,
+            "delta_joint_pp": 14.280570844790883,
+            "gained_pp": 15.408848904350643,
+            "destroyed_pp": 1.1282780595597601
+          }
+        },
+        {
+          "step": 3,
+          "legal_sites": 45,
+          "legal_actions": 270,
+          "positive_actions": 199,
+          "negative_actions": 71,
+          "zero_actions": 0,
+          "positive_fraction": 0.737037037037037,
+          "negative_fraction": 0.26296296296296295,
+          "destructive_fraction": 1.0,
+          "mean_destroyed_pp": 2.7121111579497605,
+          "max_destroyed_pp": 12.202685004748039,
+          "mean_gained_pp": 3.515105631155803,
+          "old_joint_coverage": 0.48592015193724486,
+          "greedy_choice": {
+            "index": 43,
+            "site": "roof_6",
+            "channels": [
+              0,
+              2,
+              1
+            ],
+            "delta_score_pp": 7.062276455877747,
+            "delta_joint_pp": 6.693609724703754,
+            "gained_pp": 7.187315760338798,
+            "destroyed_pp": 0.49370603563504456
+          }
+        },
+        {
+          "step": 4,
+          "legal_sites": 44,
+          "legal_actions": 264,
+          "positive_actions": 174,
+          "negative_actions": 90,
+          "zero_actions": 0,
+          "positive_fraction": 0.6590909090909091,
+          "negative_fraction": 0.3409090909090909,
+          "destructive_fraction": 1.0,
+          "mean_destroyed_pp": 2.888175535195972,
+          "max_destroyed_pp": 12.165330765041832,
+          "mean_gained_pp": 3.0943637102811175,
+          "old_joint_coverage": 0.5528562491842824,
+          "greedy_choice": {
+            "index": 36,
+            "site": "roof_21",
+            "channels": [
+              1,
+              2,
+              0
+            ],
+            "delta_score_pp": 6.163026436000473,
+            "delta_joint_pp": 5.815560066067499,
+            "gained_pp": 6.855628113790916,
+            "destroyed_pp": 1.0400680477234165
+          }
+        },
+        {
+          "step": 5,
+          "legal_sites": 43,
+          "legal_actions": 258,
+          "positive_actions": 142,
+          "negative_actions": 116,
+          "zero_actions": 0,
+          "positive_fraction": 0.5503875968992248,
+          "negative_fraction": 0.4496124031007752,
+          "destructive_fraction": 1.0,
+          "mean_destroyed_pp": 3.044606027900446,
+          "max_destroyed_pp": 12.014563652974612,
+          "mean_gained_pp": 2.604742149861916,
+          "old_joint_coverage": 0.6110118498449574,
+          "greedy_choice": {
+            "index": 32,
+            "site": "roof_17",
+            "channels": [
+              0,
+              2,
+              1
+            ],
+            "delta_score_pp": 4.544078707933352,
+            "delta_joint_pp": 4.296637668375361,
+            "gained_pp": 4.9033065252906205,
+            "destroyed_pp": 0.6066688569152598
+          }
+        },
+        {
+          "step": 6,
+          "legal_sites": 42,
+          "legal_actions": 252,
+          "positive_actions": 115,
+          "negative_actions": 137,
+          "zero_actions": 0,
+          "positive_fraction": 0.45634920634920634,
+          "negative_fraction": 0.5436507936507936,
+          "destructive_fraction": 1.0,
+          "mean_destroyed_pp": 3.166123640747511,
+          "max_destroyed_pp": 12.027615134317745,
+          "mean_gained_pp": 2.333547000441693,
+          "old_joint_coverage": 0.653978226528711,
+          "greedy_choice": {
+            "index": 30,
+            "site": "roof_15",
+            "channels": [
+              0,
+              2,
+              1
+            ],
+            "delta_score_pp": 4.354059867937865,
+            "delta_joint_pp": 4.073412332299716,
+            "gained_pp": 5.637339838071621,
+            "destroyed_pp": 1.563927505771905
+          }
+        },
+        {
+          "step": 7,
+          "legal_sites": 41,
+          "legal_actions": 246,
+          "positive_actions": 77,
+          "negative_actions": 169,
+          "zero_actions": 0,
+          "positive_fraction": 0.3130081300813008,
+          "negative_fraction": 0.6869918699186992,
+          "destructive_fraction": 1.0,
+          "mean_destroyed_pp": 3.308581621575024,
+          "max_destroyed_pp": 12.391256407602263,
+          "mean_gained_pp": 1.6033527122401563,
+          "old_joint_coverage": 0.6947123498517082,
+          "greedy_choice": {
+            "index": 26,
+            "site": "roof_11",
+            "channels": [
+              2,
+              0,
+              1
+            ],
+            "delta_score_pp": 2.149947030595123,
+            "delta_joint_pp": 2.0031773606304317,
+            "gained_pp": 2.9226317187000723,
+            "destroyed_pp": 0.9194543580696409
+          }
+        }
+      ]
+    }
+  }
+}

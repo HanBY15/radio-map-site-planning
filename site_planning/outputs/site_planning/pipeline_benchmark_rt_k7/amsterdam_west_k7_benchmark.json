@@ -1,0 +1,1434 @@
+{
+  "region": "amsterdam_west",
+  "k": 7,
+  "site_for_rt": "road_3",
+  "map_source": "rt",
+  "sample_interval_s": 0.5,
+  "gpu_index": 0,
+  "requested_repeats": 1,
+  "stages": {
+    "greedy": [
+      {
+        "returncode": 0,
+        "wall_seconds": 111.01982129999669,
+        "samples": 169,
+        "resources": {
+          "cpu_percent_one_core": {
+            "mean": 96.29171597633136,
+            "peak": 103.1
+          },
+          "rss_mib": {
+            "mean": 444.83887296597635,
+            "peak": 500.11328125
+          },
+          "process_gpu_memory_mib": {
+            "mean": 0.0,
+            "peak": 0.0
+          },
+          "device_gpu_util_percent": {
+            "mean": 17.775147928994084,
+            "peak": 56.0
+          },
+          "device_gpu_memory_mib": {
+            "mean": 3195.976331360947,
+            "peak": 3465.0
+          }
+        },
+        "phase_resources": {
+          "greedy_search": {
+            "cpu_percent_one_core": {
+              "mean": 99.19746835443037,
+              "peak": 103.1
+            },
+            "rss_mib": {
+              "mean": 464.04440268987344,
+              "peak": 500.11328125
+            },
+            "process_gpu_memory_mib": {
+              "mean": 0.0,
+              "peak": 0.0
+            },
+            "device_gpu_util_percent": {
+              "mean": 18.069620253164558,
+              "peak": 56.0
+            },
+            "device_gpu_memory_mib": {
+              "mean": 3200.5759493670885,
+              "peak": 3465.0
+            }
+          },
+          "planning_setup": {
+            "cpu_percent_one_core": {
+              "mean": 56.3,
+              "peak": 68.8
+            },
+            "rss_mib": {
+              "mean": 285.91796875,
+              "peak": 334.25
+            },
+            "process_gpu_memory_mib": {
+              "mean": 0.0,
+              "peak": 0.0
+            },
+            "device_gpu_util_percent": {
+              "mean": 10.0,
+              "peak": 12.0
+            },
+            "device_gpu_memory_mib": {
+              "mean": 3125.0,
+              "peak": 3125.0
+            }
+          },
+          "reporting": {
+            "cpu_percent_one_core": {
+              "mean": 100.0,
+              "peak": 100.0
+            },
+            "rss_mib": {
+              "mean": 201.046875,
+              "peak": 201.046875
+            },
+            "process_gpu_memory_mib": {
+              "mean": 0.0,
+              "peak": 0.0
+            },
+            "device_gpu_util_percent": {
+              "mean": 17.0,
+              "peak": 17.0
+            },
+            "device_gpu_memory_mib": {
+              "mean": 3134.0,
+              "peak": 3134.0
+            }
+          },
+          "startup": {
+            "cpu_percent_one_core": {
+              "mean": 48.4375,
+              "peak": 71.9
+            },
+            "rss_mib": {
+              "mean": 135.73388671875,
+              "peak": 199.578125
+            },
+            "process_gpu_memory_mib": {
+              "mean": 0.0,
+              "peak": 0.0
+            },
+            "device_gpu_util_percent": {
+              "mean": 14.0,
+              "peak": 19.0
+            },
+            "device_gpu_memory_mib": {
+              "mean": 3130.625,
+              "peak": 3134.0
+            }
+          }
+        },
+        "result": {
+          "stage": "greedy",
+          "region": "amsterdam_west",
+          "k": 7,
+          "map_source": "rt",
+          "planning_score": 0.7186742232431905,
+          "joint_coverage": 0.6835562533027556,
+          "sites": [
+            "roof_20",
+            "roof_23",
+            "roof_15",
+            "roof_19",
+            "roof_12",
+            "roof_24",
+            "roof_13"
+          ],
+          "substage_seconds": {
+            "greedy_search": 103.8199692999915
+          },
+          "compute_only_seconds": 103.8199692999915
+        },
+        "stdout_tail": "{\"stage\": \"greedy\", \"region\": \"amsterdam_west\", \"k\": 7, \"map_source\": \"rt\", \"planning_score\": 0.7186742232431905, \"joint_coverage\": 0.6835562533027556, \"sites\": [\"roof_20\", \"roof_23\", \"roof_15\", \"roof_19\", \"roof_12\", \"roof_24\", \"roof_13\"], \"substage_seconds\": {\"greedy_search\": 103.8199692999915}, \"compute_only_seconds\": 103.8199692999915}\n",
+        "repeat": 1
+      }
+    ],
+    "proposed": [
+      {
+        "returncode": 0,
+        "wall_seconds": 159.25371129999985,
+        "samples": 242,
+        "resources": {
+          "cpu_percent_one_core": {
+            "mean": 106.08842975206612,
+            "peak": 515.6
+          },
+          "rss_mib": {
+            "mean": 481.3245900051653,
+            "peak": 546.88671875
+          },
+          "process_gpu_memory_mib": {
+            "mean": 0.0,
+            "peak": 0.0
+          },
+          "device_gpu_util_percent": {
+            "mean": 31.487603305785125,
+            "peak": 53.0
+          },
+          "device_gpu_memory_mib": {
+            "mean": 3119.115702479339,
+            "peak": 3288.0
+          }
+        },
+        "phase_resources": {
+          "beam_search": {
+            "cpu_percent_one_core": {
+              "mean": 108.46727272727271,
+              "peak": 515.6
+            },
+            "rss_mib": {
+              "mean": 501.6475378787879,
+              "peak": 546.88671875
+            },
+            "process_gpu_memory_mib": {
+              "mean": 0.0,
+              "peak": 0.0
+            },
+            "device_gpu_util_percent": {
+              "mean": 30.266666666666666,
+              "peak": 53.0
+            },
+            "device_gpu_memory_mib": {
+              "mean": 3121.4727272727273,
+              "peak": 3288.0
+            }
+          },
+          "frequency_refine": {
+            "cpu_percent_one_core": {
+              "mean": 99.2,
+              "peak": 100.0
+            },
+            "rss_mib": {
+              "mean": 435.9375,
+              "peak": 454.0703125
+            },
+            "process_gpu_memory_mib": {
+              "mean": 0.0,
+              "peak": 0.0
+            },
+            "device_gpu_util_percent": {
+              "mean": 35.56521739130435,
+              "peak": 48.0
+            },
+            "device_gpu_memory_mib": {
+              "mean": 3112.6521739130435,
+              "peak": 3121.0
+            }
+          },
+          "one_swap": {
+            "cpu_percent_one_core": {
+              "mean": 103.79583333333335,
+              "peak": 321.9
+            },
+            "rss_mib": {
+              "mean": 472.9737955729167,
+              "peak": 510.15234375
+            },
+            "process_gpu_memory_mib": {
+              "mean": 0.0,
+              "peak": 0.0
+            },
+            "device_gpu_util_percent": {
+              "mean": 35.125,
+              "peak": 47.0
+            },
+            "device_gpu_memory_mib": {
+              "mean": 3112.5208333333335,
+              "peak": 3119.0
+            }
+          },
+          "planning_setup": {
+            "cpu_percent_one_core": {
+              "mean": 93.8,
+              "peak": 93.8
+            },
+            "rss_mib": {
+              "mean": 239.9609375,
+              "peak": 239.9609375
+            },
+            "process_gpu_memory_mib": {
+              "mean": 0.0,
+              "peak": 0.0
+            },
+            "device_gpu_util_percent": {
+              "mean": 12.0,
+              "peak": 12.0
+            },
+            "device_gpu_memory_mib": {
+              "mean": 3137.0,
+              "peak": 3137.0
+            }
+          },
+          "reporting": {
+            "cpu_percent_one_core": {
+              "mean": 100.0,
+              "peak": 100.0
+            },
+            "rss_mib": {
+              "mean": 209.26171875,
+              "peak": 209.26171875
+            },
+            "process_gpu_memory_mib": {
+              "mean": 0.0,
+              "peak": 0.0
+            },
+            "device_gpu_util_percent": {
+              "mean": 38.0,
+              "peak": 38.0
+            },
+            "device_gpu_memory_mib": {
+              "mean": 3113.0,
+              "peak": 3113.0
+            }
+          },
+          "startup": {
+            "cpu_percent_one_core": {
+              "mean": 79.675,
+              "peak": 93.8
+            },
+            "rss_mib": {
+              "mean": 132.544921875,
+              "peak": 179.578125
+            },
+            "process_gpu_memory_mib": {
+              "mean": 0.0,
+              "peak": 0.0
+            },
+            "device_gpu_util_percent": {
+              "mean": 18.0,
+              "peak": 23.0
+            },
+            "device_gpu_memory_mib": {
+              "mean": 3135.25,
+              "peak": 3137.0
+            }
+          }
+        },
+        "result": {
+          "stage": "proposed",
+          "region": "amsterdam_west",
+          "k": 7,
+          "map_source": "rt",
+          "planning_score": 0.7188281380667272,
+          "joint_coverage": 0.6837101681262923,
+          "sites": [
+            "roof_20",
+            "roof_23",
+            "roof_15",
+            "roof_19",
+            "roof_12",
+            "roof_24",
+            "roof_13"
+          ],
+          "substage_seconds": {
+            "beam_search": 108.11844029999338,
+            "one_swap": 32.1421299999929,
+            "frequency_refine": 14.898728699990897
+          },
+          "compute_only_seconds": 155.15929899997718
+        },
+        "stdout_tail": "{\"stage\": \"proposed\", \"region\": \"amsterdam_west\", \"k\": 7, \"map_source\": \"rt\", \"planning_score\": 0.7188281380667272, \"joint_coverage\": 0.6837101681262923, \"sites\": [\"roof_20\", \"roof_23\", \"roof_15\", \"roof_19\", \"roof_12\", \"roof_24\", \"roof_13\"], \"substage_seconds\": {\"beam_search\": 108.11844029999338, \"one_swap\": 32.1421299999929, \"frequency_refine\": 14.898728699990897}, \"compute_only_seconds\": 155.15929899997718}\n",
+        "repeat": 1
+      }
+    ]
+  },
+  "summary": {
+    "greedy": {
+      "successful_runs": 1,
+      "wall_seconds": {
+        "mean": 111.01982129999669,
+        "std": 0.0,
+        "min": 111.01982129999669,
+        "max": 111.01982129999669,
+        "count": 1
+      },
+      "resources": {
+        "cpu_percent_one_core": {
+          "run_mean": {
+            "mean": 96.29171597633136,
+            "std": 0.0,
+            "min": 96.29171597633136,
+            "max": 96.29171597633136,
+            "count": 1
+          },
+          "run_peak": {
+            "mean": 103.1,
+            "std": 0.0,
+            "min": 103.1,
+            "max": 103.1,
+            "count": 1
+          }
+        },
+        "rss_mib": {
+          "run_mean": {
+            "mean": 444.83887296597635,
+            "std": 0.0,
+            "min": 444.83887296597635,
+            "max": 444.83887296597635,
+            "count": 1
+          },
+          "run_peak": {
+            "mean": 500.11328125,
+            "std": 0.0,
+            "min": 500.11328125,
+            "max": 500.11328125,
+            "count": 1
+          }
+        },
+        "process_gpu_memory_mib": {
+          "run_mean": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 1
+          },
+          "run_peak": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 1
+          }
+        },
+        "device_gpu_util_percent": {
+          "run_mean": {
+            "mean": 17.775147928994084,
+            "std": 0.0,
+            "min": 17.775147928994084,
+            "max": 17.775147928994084,
+            "count": 1
+          },
+          "run_peak": {
+            "mean": 56.0,
+            "std": 0.0,
+            "min": 56.0,
+            "max": 56.0,
+            "count": 1
+          }
+        },
+        "device_gpu_memory_mib": {
+          "run_mean": {
+            "mean": 3195.976331360947,
+            "std": 0.0,
+            "min": 3195.976331360947,
+            "max": 3195.976331360947,
+            "count": 1
+          },
+          "run_peak": {
+            "mean": 3465.0,
+            "std": 0.0,
+            "min": 3465.0,
+            "max": 3465.0,
+            "count": 1
+          }
+        }
+      },
+      "phase_resources": {
+        "greedy_search": {
+          "cpu_percent_one_core": {
+            "run_mean": {
+              "mean": 99.19746835443037,
+              "std": 0.0,
+              "min": 99.19746835443037,
+              "max": 99.19746835443037,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 103.1,
+              "std": 0.0,
+              "min": 103.1,
+              "max": 103.1,
+              "count": 1
+            }
+          },
+          "rss_mib": {
+            "run_mean": {
+              "mean": 464.04440268987344,
+              "std": 0.0,
+              "min": 464.04440268987344,
+              "max": 464.04440268987344,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 500.11328125,
+              "std": 0.0,
+              "min": 500.11328125,
+              "max": 500.11328125,
+              "count": 1
+            }
+          },
+          "process_gpu_memory_mib": {
+            "run_mean": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "count": 1
+            }
+          },
+          "device_gpu_util_percent": {
+            "run_mean": {
+              "mean": 18.069620253164558,
+              "std": 0.0,
+              "min": 18.069620253164558,
+              "max": 18.069620253164558,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 56.0,
+              "std": 0.0,
+              "min": 56.0,
+              "max": 56.0,
+              "count": 1
+            }
+          },
+          "device_gpu_memory_mib": {
+            "run_mean": {
+              "mean": 3200.5759493670885,
+              "std": 0.0,
+              "min": 3200.5759493670885,
+              "max": 3200.5759493670885,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 3465.0,
+              "std": 0.0,
+              "min": 3465.0,
+              "max": 3465.0,
+              "count": 1
+            }
+          }
+        },
+        "planning_setup": {
+          "cpu_percent_one_core": {
+            "run_mean": {
+              "mean": 56.3,
+              "std": 0.0,
+              "min": 56.3,
+              "max": 56.3,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 68.8,
+              "std": 0.0,
+              "min": 68.8,
+              "max": 68.8,
+              "count": 1
+            }
+          },
+          "rss_mib": {
+            "run_mean": {
+              "mean": 285.91796875,
+              "std": 0.0,
+              "min": 285.91796875,
+              "max": 285.91796875,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 334.25,
+              "std": 0.0,
+              "min": 334.25,
+              "max": 334.25,
+              "count": 1
+            }
+          },
+          "process_gpu_memory_mib": {
+            "run_mean": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "count": 1
+            }
+          },
+          "device_gpu_util_percent": {
+            "run_mean": {
+              "mean": 10.0,
+              "std": 0.0,
+              "min": 10.0,
+              "max": 10.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 12.0,
+              "std": 0.0,
+              "min": 12.0,
+              "max": 12.0,
+              "count": 1
+            }
+          },
+          "device_gpu_memory_mib": {
+            "run_mean": {
+              "mean": 3125.0,
+              "std": 0.0,
+              "min": 3125.0,
+              "max": 3125.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 3125.0,
+              "std": 0.0,
+              "min": 3125.0,
+              "max": 3125.0,
+              "count": 1
+            }
+          }
+        },
+        "reporting": {
+          "cpu_percent_one_core": {
+            "run_mean": {
+              "mean": 100.0,
+              "std": 0.0,
+              "min": 100.0,
+              "max": 100.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 100.0,
+              "std": 0.0,
+              "min": 100.0,
+              "max": 100.0,
+              "count": 1
+            }
+          },
+          "rss_mib": {
+            "run_mean": {
+              "mean": 201.046875,
+              "std": 0.0,
+              "min": 201.046875,
+              "max": 201.046875,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 201.046875,
+              "std": 0.0,
+              "min": 201.046875,
+              "max": 201.046875,
+              "count": 1
+            }
+          },
+          "process_gpu_memory_mib": {
+            "run_mean": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "count": 1
+            }
+          },
+          "device_gpu_util_percent": {
+            "run_mean": {
+              "mean": 17.0,
+              "std": 0.0,
+              "min": 17.0,
+              "max": 17.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 17.0,
+              "std": 0.0,
+              "min": 17.0,
+              "max": 17.0,
+              "count": 1
+            }
+          },
+          "device_gpu_memory_mib": {
+            "run_mean": {
+              "mean": 3134.0,
+              "std": 0.0,
+              "min": 3134.0,
+              "max": 3134.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 3134.0,
+              "std": 0.0,
+              "min": 3134.0,
+              "max": 3134.0,
+              "count": 1
+            }
+          }
+        },
+        "startup": {
+          "cpu_percent_one_core": {
+            "run_mean": {
+              "mean": 48.4375,
+              "std": 0.0,
+              "min": 48.4375,
+              "max": 48.4375,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 71.9,
+              "std": 0.0,
+              "min": 71.9,
+              "max": 71.9,
+              "count": 1
+            }
+          },
+          "rss_mib": {
+            "run_mean": {
+              "mean": 135.73388671875,
+              "std": 0.0,
+              "min": 135.73388671875,
+              "max": 135.73388671875,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 199.578125,
+              "std": 0.0,
+              "min": 199.578125,
+              "max": 199.578125,
+              "count": 1
+            }
+          },
+          "process_gpu_memory_mib": {
+            "run_mean": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "count": 1
+            }
+          },
+          "device_gpu_util_percent": {
+            "run_mean": {
+              "mean": 14.0,
+              "std": 0.0,
+              "min": 14.0,
+              "max": 14.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 19.0,
+              "std": 0.0,
+              "min": 19.0,
+              "max": 19.0,
+              "count": 1
+            }
+          },
+          "device_gpu_memory_mib": {
+            "run_mean": {
+              "mean": 3130.625,
+              "std": 0.0,
+              "min": 3130.625,
+              "max": 3130.625,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 3134.0,
+              "std": 0.0,
+              "min": 3134.0,
+              "max": 3134.0,
+              "count": 1
+            }
+          }
+        }
+      },
+      "compute_only_seconds": {
+        "mean": 103.8199692999915,
+        "std": 0.0,
+        "min": 103.8199692999915,
+        "max": 103.8199692999915,
+        "count": 1
+      },
+      "planning_score": {
+        "mean": 0.7186742232431905,
+        "std": 0.0,
+        "min": 0.7186742232431905,
+        "max": 0.7186742232431905,
+        "count": 1
+      },
+      "joint_coverage": {
+        "mean": 0.6835562533027556,
+        "std": 0.0,
+        "min": 0.6835562533027556,
+        "max": 0.6835562533027556,
+        "count": 1
+      },
+      "substage_seconds": {
+        "greedy_search": {
+          "mean": 103.8199692999915,
+          "std": 0.0,
+          "min": 103.8199692999915,
+          "max": 103.8199692999915,
+          "count": 1
+        }
+      }
+    },
+    "proposed": {
+      "successful_runs": 1,
+      "wall_seconds": {
+        "mean": 159.25371129999985,
+        "std": 0.0,
+        "min": 159.25371129999985,
+        "max": 159.25371129999985,
+        "count": 1
+      },
+      "resources": {
+        "cpu_percent_one_core": {
+          "run_mean": {
+            "mean": 106.08842975206612,
+            "std": 0.0,
+            "min": 106.08842975206612,
+            "max": 106.08842975206612,
+            "count": 1
+          },
+          "run_peak": {
+            "mean": 515.6,
+            "std": 0.0,
+            "min": 515.6,
+            "max": 515.6,
+            "count": 1
+          }
+        },
+        "rss_mib": {
+          "run_mean": {
+            "mean": 481.3245900051653,
+            "std": 0.0,
+            "min": 481.3245900051653,
+            "max": 481.3245900051653,
+            "count": 1
+          },
+          "run_peak": {
+            "mean": 546.88671875,
+            "std": 0.0,
+            "min": 546.88671875,
+            "max": 546.88671875,
+            "count": 1
+          }
+        },
+        "process_gpu_memory_mib": {
+          "run_mean": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 1
+          },
+          "run_peak": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 1
+          }
+        },
+        "device_gpu_util_percent": {
+          "run_mean": {
+            "mean": 31.487603305785125,
+            "std": 0.0,
+            "min": 31.487603305785125,
+            "max": 31.487603305785125,
+            "count": 1
+          },
+          "run_peak": {
+            "mean": 53.0,
+            "std": 0.0,
+            "min": 53.0,
+            "max": 53.0,
+            "count": 1
+          }
+        },
+        "device_gpu_memory_mib": {
+          "run_mean": {
+            "mean": 3119.115702479339,
+            "std": 0.0,
+            "min": 3119.115702479339,
+            "max": 3119.115702479339,
+            "count": 1
+          },
+          "run_peak": {
+            "mean": 3288.0,
+            "std": 0.0,
+            "min": 3288.0,
+            "max": 3288.0,
+            "count": 1
+          }
+        }
+      },
+      "phase_resources": {
+        "beam_search": {
+          "cpu_percent_one_core": {
+            "run_mean": {
+              "mean": 108.46727272727271,
+              "std": 0.0,
+              "min": 108.46727272727271,
+              "max": 108.46727272727271,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 515.6,
+              "std": 0.0,
+              "min": 515.6,
+              "max": 515.6,
+              "count": 1
+            }
+          },
+          "rss_mib": {
+            "run_mean": {
+              "mean": 501.6475378787879,
+              "std": 0.0,
+              "min": 501.6475378787879,
+              "max": 501.6475378787879,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 546.88671875,
+              "std": 0.0,
+              "min": 546.88671875,
+              "max": 546.88671875,
+              "count": 1
+            }
+          },
+          "process_gpu_memory_mib": {
+            "run_mean": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "count": 1
+            }
+          },
+          "device_gpu_util_percent": {
+            "run_mean": {
+              "mean": 30.266666666666666,
+              "std": 0.0,
+              "min": 30.266666666666666,
+              "max": 30.266666666666666,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 53.0,
+              "std": 0.0,
+              "min": 53.0,
+              "max": 53.0,
+              "count": 1
+            }
+          },
+          "device_gpu_memory_mib": {
+            "run_mean": {
+              "mean": 3121.4727272727273,
+              "std": 0.0,
+              "min": 3121.4727272727273,
+              "max": 3121.4727272727273,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 3288.0,
+              "std": 0.0,
+              "min": 3288.0,
+              "max": 3288.0,
+              "count": 1
+            }
+          }
+        },
+        "frequency_refine": {
+          "cpu_percent_one_core": {
+            "run_mean": {
+              "mean": 99.2,
+              "std": 0.0,
+              "min": 99.2,
+              "max": 99.2,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 100.0,
+              "std": 0.0,
+              "min": 100.0,
+              "max": 100.0,
+              "count": 1
+            }
+          },
+          "rss_mib": {
+            "run_mean": {
+              "mean": 435.9375,
+              "std": 0.0,
+              "min": 435.9375,
+              "max": 435.9375,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 454.0703125,
+              "std": 0.0,
+              "min": 454.0703125,
+              "max": 454.0703125,
+              "count": 1
+            }
+          },
+          "process_gpu_memory_mib": {
+            "run_mean": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "count": 1
+            }
+          },
+          "device_gpu_util_percent": {
+            "run_mean": {
+              "mean": 35.56521739130435,
+              "std": 0.0,
+              "min": 35.56521739130435,
+              "max": 35.56521739130435,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 48.0,
+              "std": 0.0,
+              "min": 48.0,
+              "max": 48.0,
+              "count": 1
+            }
+          },
+          "device_gpu_memory_mib": {
+            "run_mean": {
+              "mean": 3112.6521739130435,
+              "std": 0.0,
+              "min": 3112.6521739130435,
+              "max": 3112.6521739130435,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 3121.0,
+              "std": 0.0,
+              "min": 3121.0,
+              "max": 3121.0,
+              "count": 1
+            }
+          }
+        },
+        "one_swap": {
+          "cpu_percent_one_core": {
+            "run_mean": {
+              "mean": 103.79583333333335,
+              "std": 0.0,
+              "min": 103.79583333333335,
+              "max": 103.79583333333335,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 321.9,
+              "std": 0.0,
+              "min": 321.9,
+              "max": 321.9,
+              "count": 1
+            }
+          },
+          "rss_mib": {
+            "run_mean": {
+              "mean": 472.9737955729167,
+              "std": 0.0,
+              "min": 472.9737955729167,
+              "max": 472.9737955729167,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 510.15234375,
+              "std": 0.0,
+              "min": 510.15234375,
+              "max": 510.15234375,
+              "count": 1
+            }
+          },
+          "process_gpu_memory_mib": {
+            "run_mean": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "count": 1
+            }
+          },
+          "device_gpu_util_percent": {
+            "run_mean": {
+              "mean": 35.125,
+              "std": 0.0,
+              "min": 35.125,
+              "max": 35.125,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 47.0,
+              "std": 0.0,
+              "min": 47.0,
+              "max": 47.0,
+              "count": 1
+            }
+          },
+          "device_gpu_memory_mib": {
+            "run_mean": {
+              "mean": 3112.5208333333335,
+              "std": 0.0,
+              "min": 3112.5208333333335,
+              "max": 3112.5208333333335,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 3119.0,
+              "std": 0.0,
+              "min": 3119.0,
+              "max": 3119.0,
+              "count": 1
+            }
+          }
+        },
+        "planning_setup": {
+          "cpu_percent_one_core": {
+            "run_mean": {
+              "mean": 93.8,
+              "std": 0.0,
+              "min": 93.8,
+              "max": 93.8,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 93.8,
+              "std": 0.0,
+              "min": 93.8,
+              "max": 93.8,
+              "count": 1
+            }
+          },
+          "rss_mib": {
+            "run_mean": {
+              "mean": 239.9609375,
+              "std": 0.0,
+              "min": 239.9609375,
+              "max": 239.9609375,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 239.9609375,
+              "std": 0.0,
+              "min": 239.9609375,
+              "max": 239.9609375,
+              "count": 1
+            }
+          },
+          "process_gpu_memory_mib": {
+            "run_mean": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "count": 1
+            }
+          },
+          "device_gpu_util_percent": {
+            "run_mean": {
+              "mean": 12.0,
+              "std": 0.0,
+              "min": 12.0,
+              "max": 12.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 12.0,
+              "std": 0.0,
+              "min": 12.0,
+              "max": 12.0,
+              "count": 1
+            }
+          },
+          "device_gpu_memory_mib": {
+            "run_mean": {
+              "mean": 3137.0,
+              "std": 0.0,
+              "min": 3137.0,
+              "max": 3137.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 3137.0,
+              "std": 0.0,
+              "min": 3137.0,
+              "max": 3137.0,
+              "count": 1
+            }
+          }
+        },
+        "reporting": {
+          "cpu_percent_one_core": {
+            "run_mean": {
+              "mean": 100.0,
+              "std": 0.0,
+              "min": 100.0,
+              "max": 100.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 100.0,
+              "std": 0.0,
+              "min": 100.0,
+              "max": 100.0,
+              "count": 1
+            }
+          },
+          "rss_mib": {
+            "run_mean": {
+              "mean": 209.26171875,
+              "std": 0.0,
+              "min": 209.26171875,
+              "max": 209.26171875,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 209.26171875,
+              "std": 0.0,
+              "min": 209.26171875,
+              "max": 209.26171875,
+              "count": 1
+            }
+          },
+          "process_gpu_memory_mib": {
+            "run_mean": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "count": 1
+            }
+          },
+          "device_gpu_util_percent": {
+            "run_mean": {
+              "mean": 38.0,
+              "std": 0.0,
+              "min": 38.0,
+              "max": 38.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 38.0,
+              "std": 0.0,
+              "min": 38.0,
+              "max": 38.0,
+              "count": 1
+            }
+          },
+          "device_gpu_memory_mib": {
+            "run_mean": {
+              "mean": 3113.0,
+              "std": 0.0,
+              "min": 3113.0,
+              "max": 3113.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 3113.0,
+              "std": 0.0,
+              "min": 3113.0,
+              "max": 3113.0,
+              "count": 1
+            }
+          }
+        },
+        "startup": {
+          "cpu_percent_one_core": {
+            "run_mean": {
+              "mean": 79.675,
+              "std": 0.0,
+              "min": 79.675,
+              "max": 79.675,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 93.8,
+              "std": 0.0,
+              "min": 93.8,
+              "max": 93.8,
+              "count": 1
+            }
+          },
+          "rss_mib": {
+            "run_mean": {
+              "mean": 132.544921875,
+              "std": 0.0,
+              "min": 132.544921875,
+              "max": 132.544921875,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 179.578125,
+              "std": 0.0,
+              "min": 179.578125,
+              "max": 179.578125,
+              "count": 1
+            }
+          },
+          "process_gpu_memory_mib": {
+            "run_mean": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "count": 1
+            }
+          },
+          "device_gpu_util_percent": {
+            "run_mean": {
+              "mean": 18.0,
+              "std": 0.0,
+              "min": 18.0,
+              "max": 18.0,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 23.0,
+              "std": 0.0,
+              "min": 23.0,
+              "max": 23.0,
+              "count": 1
+            }
+          },
+          "device_gpu_memory_mib": {
+            "run_mean": {
+              "mean": 3135.25,
+              "std": 0.0,
+              "min": 3135.25,
+              "max": 3135.25,
+              "count": 1
+            },
+            "run_peak": {
+              "mean": 3137.0,
+              "std": 0.0,
+              "min": 3137.0,
+              "max": 3137.0,
+              "count": 1
+            }
+          }
+        }
+      },
+      "compute_only_seconds": {
+        "mean": 155.15929899997718,
+        "std": 0.0,
+        "min": 155.15929899997718,
+        "max": 155.15929899997718,
+        "count": 1
+      },
+      "planning_score": {
+        "mean": 0.7188281380667272,
+        "std": 0.0,
+        "min": 0.7188281380667272,
+        "max": 0.7188281380667272,
+        "count": 1
+      },
+      "joint_coverage": {
+        "mean": 0.6837101681262923,
+        "std": 0.0,
+        "min": 0.6837101681262923,
+        "max": 0.6837101681262923,
+        "count": 1
+      },
+      "substage_seconds": {
+        "beam_search": {
+          "mean": 108.11844029999338,
+          "std": 0.0,
+          "min": 108.11844029999338,
+          "max": 108.11844029999338,
+          "count": 1
+        },
+        "frequency_refine": {
+          "mean": 14.898728699990897,
+          "std": 0.0,
+          "min": 14.898728699990897,
+          "max": 14.898728699990897,
+          "count": 1
+        },
+        "one_swap": {
+          "mean": 32.1421299999929,
+          "std": 0.0,
+          "min": 32.1421299999929,
+          "max": 32.1421299999929,
+          "count": 1
+        }
+      }
+    }
+  },
+  "notes": [
+    "Wall time includes process startup and input loading.",
+    "CPU percent is normalized to one core (100% = one full core).",
+    "GPU utilization and total memory are device-wide; process GPU memory is PID-filtered.",
+    "By default RT timing covers one site's three sectors and four heights; --rt-all-candidates times all sites.",
+    "Radio Unfolding timing covers all candidate sites; planning uses the same predicted maps.",
+    "Planning compute_only_seconds excludes propagation-map generation, setup, and reporting.",
+    "Phase CPU/GPU metrics are sampled; phases shorter than the sample interval may have no samples."
+  ]
+}

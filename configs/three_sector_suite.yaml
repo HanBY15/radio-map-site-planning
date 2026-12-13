@@ -1,0 +1,33 @@
+suite:
+  base: three_sector_rss.yaml
+  experiments:
+    - name: three_sector_baseline
+    - name: three_sector_zero50
+      matrix:
+        experiment.output_dir: [outputs/three_sector_dataset/ablations]
+        trainer.observation.zero_probability: [0.5]
+    - name: three_sector_no_observation
+      matrix:
+        experiment.output_dir: [outputs/three_sector_dataset/ablations]
+        model.params.observation_enabled: [false]
+        trainer.observation.train_mode: [zero]
+    - name: three_sector_projection_only
+      matrix:
+        experiment.output_dir: [outputs/three_sector_dataset/ablations]
+        model.params.observation_input_mode: [projection_only]
+    - name: three_sector_no_antenna_gain
+      matrix:
+        experiment.output_dir: [outputs/three_sector_dataset/ablations]
+        data.params.antenna_gain_enabled: [false]
+    - name: three_sector_local_los
+      matrix:
+        experiment.output_dir: [outputs/three_sector_dataset/ablations]
+        data.params.los_mode: [local]
+    - name: three_sector_width48
+      matrix:
+        experiment.output_dir: [outputs/three_sector_dataset/ablations]
+        model.params.env_channels: [48]
+    - name: three_sector_unshared
+      matrix:
+        experiment.output_dir: [outputs/three_sector_dataset/ablations]
+        model.params.parameter_sharing: [unshared]

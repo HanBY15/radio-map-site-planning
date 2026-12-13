@@ -1,0 +1,1117 @@
+{
+  "beam_width": 3,
+  "frequency_passes": 2,
+  "sinr_threshold_db": 20.0,
+  "rows": [
+    {
+      "region": "amsterdam_west",
+      "p0_count": 10,
+      "k": 4,
+      "existing": [
+        {
+          "site_id": "roof_18",
+          "channels": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "site_id": "road_42",
+          "channels": [
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "site_id": "roof_21",
+          "channels": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "site_id": "roof_24",
+          "channels": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "site_id": "road_35",
+          "channels": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "site_id": "road_2",
+          "channels": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "site_id": "roof_0",
+          "channels": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "site_id": "roof_14",
+          "channels": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "site_id": "roof_12",
+          "channels": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "site_id": "road_40",
+          "channels": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "greedy": {
+        "joint_coverage": 0.5615120592264241,
+        "score": 0.5987792051545342,
+        "evaluated": 852,
+        "seconds": 11.759932499844581,
+        "added": [
+          {
+            "site_id": "roof_15",
+            "channels": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "site_id": "roof_22",
+            "channels": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "site_id": "roof_13",
+            "channels": [
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "site_id": "road_26",
+            "channels": [
+              2,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "beam": {
+        "joint_coverage": 0.5615120592264241,
+        "score": 0.5987792051545342,
+        "evaluated": 2112,
+        "seconds": 26.979387399973348,
+        "added": [
+          {
+            "site_id": "roof_15",
+            "channels": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "site_id": "roof_22",
+            "channels": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "site_id": "roof_13",
+            "channels": [
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "site_id": "road_26",
+            "channels": [
+              2,
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "gap_joint_pp": 0.0,
+      "gap_score_pp": 0.0
+    },
+    {
+      "region": "amsterdam_west",
+      "p0_count": 10,
+      "k": 6,
+      "existing": [
+        {
+          "site_id": "roof_18",
+          "channels": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "site_id": "road_42",
+          "channels": [
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "site_id": "roof_21",
+          "channels": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "site_id": "roof_24",
+          "channels": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "site_id": "road_35",
+          "channels": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "site_id": "road_2",
+          "channels": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "site_id": "roof_0",
+          "channels": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "site_id": "roof_14",
+          "channels": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "site_id": "roof_12",
+          "channels": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "site_id": "road_40",
+          "channels": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "greedy": {
+        "joint_coverage": 0.5724656641681161,
+        "score": 0.6111055733840226,
+        "evaluated": 1242,
+        "seconds": 17.494467199780047,
+        "added": [
+          {
+            "site_id": "roof_15",
+            "channels": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "site_id": "roof_22",
+            "channels": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "site_id": "roof_13",
+            "channels": [
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "site_id": "road_26",
+            "channels": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "site_id": "roof_9",
+            "channels": [
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "site_id": "road_47",
+            "channels": [
+              2,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "beam": {
+        "joint_coverage": 0.5724656641681161,
+        "score": 0.6111055733840226,
+        "evaluated": 3282,
+        "seconds": 33.35077839996666,
+        "added": [
+          {
+            "site_id": "roof_15",
+            "channels": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "site_id": "roof_22",
+            "channels": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "site_id": "roof_13",
+            "channels": [
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "site_id": "road_26",
+            "channels": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "site_id": "roof_9",
+            "channels": [
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "site_id": "road_47",
+            "channels": [
+              2,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "gap_joint_pp": 0.0,
+      "gap_score_pp": 0.0
+    },
+    {
+      "region": "barcelona_nw",
+      "p0_count": 10,
+      "k": 4,
+      "existing": [
+        {
+          "site_id": "roof_23",
+          "channels": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "site_id": "road_40",
+          "channels": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "site_id": "roof_24",
+          "channels": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "site_id": "road_36",
+          "channels": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "site_id": "road_46",
+          "channels": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "site_id": "road_34",
+          "channels": [
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "site_id": "roof_4",
+          "channels": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "site_id": "road_29",
+          "channels": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "site_id": "road_2",
+          "channels": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "site_id": "roof_0",
+          "channels": [
+            1,
+            0,
+            2
+          ]
+        }
+      ],
+      "greedy": {
+        "joint_coverage": 0.4761291517263438,
+        "score": 0.5025838822474094,
+        "evaluated": 876,
+        "seconds": 9.400168499909341,
+        "added": [
+          {
+            "site_id": "road_39",
+            "channels": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "site_id": "road_32",
+            "channels": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "site_id": "roof_5",
+            "channels": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "site_id": "road_47",
+            "channels": [
+              0,
+              2,
+              1
+            ]
+          }
+        ]
+      },
+      "beam": {
+        "joint_coverage": 0.4761291517263438,
+        "score": 0.5025838822474094,
+        "evaluated": 2172,
+        "seconds": 22.15682639996521,
+        "added": [
+          {
+            "site_id": "road_39",
+            "channels": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "site_id": "road_32",
+            "channels": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "site_id": "roof_5",
+            "channels": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "site_id": "road_47",
+            "channels": [
+              0,
+              2,
+              1
+            ]
+          }
+        ]
+      },
+      "gap_joint_pp": 0.0,
+      "gap_score_pp": 0.0
+    },
+    {
+      "region": "barcelona_nw",
+      "p0_count": 10,
+      "k": 6,
+      "existing": [
+        {
+          "site_id": "roof_23",
+          "channels": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "site_id": "road_40",
+          "channels": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "site_id": "roof_24",
+          "channels": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "site_id": "road_36",
+          "channels": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "site_id": "road_46",
+          "channels": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "site_id": "road_34",
+          "channels": [
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "site_id": "roof_4",
+          "channels": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "site_id": "road_29",
+          "channels": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "site_id": "road_2",
+          "channels": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "site_id": "roof_0",
+          "channels": [
+            1,
+            0,
+            2
+          ]
+        }
+      ],
+      "greedy": {
+        "joint_coverage": 0.5320522532532027,
+        "score": 0.5621784895123142,
+        "evaluated": 1278,
+        "seconds": 13.98036429984495,
+        "added": [
+          {
+            "site_id": "road_39",
+            "channels": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "site_id": "road_32",
+            "channels": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "site_id": "roof_5",
+            "channels": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "site_id": "road_47",
+            "channels": [
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "site_id": "roof_15",
+            "channels": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "site_id": "roof_20",
+            "channels": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "beam": {
+        "joint_coverage": 0.5320522532532027,
+        "score": 0.5621784895123142,
+        "evaluated": 3378,
+        "seconds": 33.79998070001602,
+        "added": [
+          {
+            "site_id": "road_39",
+            "channels": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "site_id": "road_32",
+            "channels": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "site_id": "roof_5",
+            "channels": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "site_id": "road_47",
+            "channels": [
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "site_id": "roof_15",
+            "channels": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "site_id": "roof_20",
+            "channels": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "gap_joint_pp": 0.0,
+      "gap_score_pp": 0.0
+    },
+    {
+      "region": "berlin_east",
+      "p0_count": 10,
+      "k": 4,
+      "existing": [
+        {
+          "site_id": "road_28",
+          "channels": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "site_id": "roof_13",
+          "channels": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "site_id": "road_36",
+          "channels": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "site_id": "road_29",
+          "channels": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "site_id": "road_43",
+          "channels": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "site_id": "roof_0",
+          "channels": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "site_id": "roof_6",
+          "channels": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "site_id": "road_40",
+          "channels": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "site_id": "roof_15",
+          "channels": [
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "site_id": "roof_5",
+          "channels": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "greedy": {
+        "joint_coverage": 0.7026152468305152,
+        "score": 0.7454065128177763,
+        "evaluated": 876,
+        "seconds": 10.68770829983987,
+        "added": [
+          {
+            "site_id": "roof_1",
+            "channels": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "site_id": "roof_17",
+            "channels": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "site_id": "roof_8",
+            "channels": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "site_id": "roof_10",
+            "channels": [
+              2,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "beam": {
+        "joint_coverage": 0.7026152468305152,
+        "score": 0.7454065128177763,
+        "evaluated": 2172,
+        "seconds": 21.901761600049213,
+        "added": [
+          {
+            "site_id": "roof_1",
+            "channels": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "site_id": "roof_17",
+            "channels": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "site_id": "roof_8",
+            "channels": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "site_id": "roof_10",
+            "channels": [
+              2,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "gap_joint_pp": 0.0,
+      "gap_score_pp": 0.0
+    },
+    {
+      "region": "berlin_east",
+      "p0_count": 10,
+      "k": 6,
+      "existing": [
+        {
+          "site_id": "road_28",
+          "channels": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "site_id": "roof_13",
+          "channels": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "site_id": "road_36",
+          "channels": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "site_id": "road_29",
+          "channels": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "site_id": "road_43",
+          "channels": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "site_id": "roof_0",
+          "channels": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "site_id": "roof_6",
+          "channels": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "site_id": "road_40",
+          "channels": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "site_id": "roof_15",
+          "channels": [
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "site_id": "roof_5",
+          "channels": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "greedy": {
+        "joint_coverage": 0.7147531244796285,
+        "score": 0.7587945522441797,
+        "evaluated": 1278,
+        "seconds": 14.194835199974477,
+        "added": [
+          {
+            "site_id": "roof_1",
+            "channels": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "site_id": "roof_17",
+            "channels": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "site_id": "roof_8",
+            "channels": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "site_id": "roof_10",
+            "channels": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "site_id": "road_39",
+            "channels": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "site_id": "roof_11",
+            "channels": [
+              1,
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      "beam": {
+        "joint_coverage": 0.7147531244796285,
+        "score": 0.7587945522441797,
+        "evaluated": 3378,
+        "seconds": 35.58032129984349,
+        "added": [
+          {
+            "site_id": "roof_1",
+            "channels": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "site_id": "roof_17",
+            "channels": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "site_id": "roof_8",
+            "channels": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "site_id": "roof_10",
+            "channels": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "site_id": "road_39",
+            "channels": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "site_id": "roof_11",
+            "channels": [
+              1,
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      "gap_joint_pp": 0.0,
+      "gap_score_pp": 0.0
+    }
+  ]
+}

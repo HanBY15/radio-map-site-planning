@@ -1,0 +1,29 @@
+suite:
+  base: three_sector_rss.yaml
+  experiments:
+    - name: proj_main
+      matrix:
+        experiment.output_dir: [outputs/three_sector_dataset/projection_study]
+        model.params.observation_input_mode: [projection_only]
+    - name: proj_cnn_and_projection
+      matrix:
+        experiment.output_dir: [outputs/three_sector_dataset/projection_study]
+        model.params.observation_input_mode: [full]
+    - name: proj_cnn_only
+      matrix:
+        experiment.output_dir: [outputs/three_sector_dataset/projection_study]
+        model.params.projection_enabled: [false]
+    - name: proj_no_observation
+      matrix:
+        experiment.output_dir: [outputs/three_sector_dataset/projection_study]
+        model.params.observation_enabled: [false]
+    - name: proj_no_antenna_gain
+      matrix:
+        experiment.output_dir: [outputs/three_sector_dataset/projection_study]
+        model.params.observation_input_mode: [projection_only]
+        data.params.antenna_gain_enabled: [false]
+    - name: proj_local_los
+      matrix:
+        experiment.output_dir: [outputs/three_sector_dataset/projection_study]
+        model.params.observation_input_mode: [projection_only]
+        data.params.los_mode: [local]

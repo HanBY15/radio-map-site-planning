@@ -1,0 +1,319 @@
+{
+  "sinr_threshold_db": 20,
+  "max_added_sites": 6,
+  "greedy_unrefined_prefix": {
+    "cases": [
+      {
+        "region": "amsterdam_west",
+        "p0_count": 8,
+        "joint_coverage_pp_by_added_sites": {
+          "0": 36.551179244073,
+          "1": 45.220175155069185,
+          "2": 53.22220683073987,
+          "3": 55.81823685439145,
+          "4": 57.19218317916198,
+          "5": 58.3460313062751,
+          "6": 59.10380528748723
+        }
+      },
+      {
+        "region": "amsterdam_west",
+        "p0_count": 10,
+        "joint_coverage_pp_by_added_sites": {
+          "0": 41.640116359606594,
+          "1": 51.02481620004823,
+          "2": 53.17449323544351,
+          "3": 55.0291668590602,
+          "4": 56.15120592264241,
+          "5": 56.67451632266704,
+          "6": 57.246566416811596
+        }
+      },
+      {
+        "region": "amsterdam_west",
+        "p0_count": 12,
+        "joint_coverage_pp_by_added_sites": {
+          "0": 48.17533976697296,
+          "1": 51.10587800711087,
+          "2": 53.369452011923265,
+          "3": 55.24772590848225,
+          "4": 56.63244627090035,
+          "5": 57.73139811095207,
+          "6": 58.0520539933201
+        }
+      },
+      {
+        "region": "barcelona_nw",
+        "p0_count": 8,
+        "joint_coverage_pp_by_added_sites": {
+          "0": 27.695570930761072,
+          "1": 38.81622140295944,
+          "2": 42.1948386445129,
+          "3": 45.2645489285053,
+          "4": 47.957173880107064,
+          "5": 50.12541454135314,
+          "6": 52.114371328047405
+        }
+      },
+      {
+        "region": "barcelona_nw",
+        "p0_count": 10,
+        "joint_coverage_pp_by_added_sites": {
+          "0": 28.674477719980473,
+          "1": 34.7861219130347,
+          "2": 39.86498998367086,
+          "3": 43.84374526539064,
+          "4": 47.61291517263438,
+          "5": 51.22721074693197,
+          "6": 53.20522532532027
+        }
+      },
+      {
+        "region": "barcelona_nw",
+        "p0_count": 12,
+        "joint_coverage_pp_by_added_sites": {
+          "0": 30.945406797636483,
+          "1": 38.33392252916519,
+          "2": 42.679662643300844,
+          "3": 46.76363146642426,
+          "4": 49.314849418379545,
+          "5": 51.54453478780533,
+          "6": 53.631971449253406
+        }
+      },
+      {
+        "region": "berlin_east",
+        "p0_count": 8,
+        "joint_coverage_pp_by_added_sites": {
+          "0": 32.83977731472522,
+          "1": 50.116338204386196,
+          "2": 59.35993735288956,
+          "3": 63.65612497018412,
+          "4": 65.83662245664883,
+          "5": 67.74483903923095,
+          "6": 69.010382678434
+        }
+      },
+      {
+        "region": "berlin_east",
+        "p0_count": 10,
+        "joint_coverage_pp_by_added_sites": {
+          "0": 59.560660134925314,
+          "1": 64.72049577627061,
+          "2": 67.89290584481338,
+          "3": 69.37267379847613,
+          "4": 70.26152468305153,
+          "5": 70.97755595260061,
+          "6": 71.47531244796285
+        }
+      },
+      {
+        "region": "berlin_east",
+        "p0_count": 12,
+        "joint_coverage_pp_by_added_sites": {
+          "0": 46.786410257564235,
+          "1": 54.59929702021179,
+          "2": 59.104308338996475,
+          "3": 62.97969819574522,
+          "4": 64.61698402768714,
+          "5": 65.24930579620786,
+          "6": 65.69890682592474
+        }
+      }
+    ],
+    "absolute_targets_pp": {
+      "45": {
+        "cases": 9,
+        "reached": 9,
+        "unreachable": 0,
+        "mean_sites_if_reached": 1.4444444444444444,
+        "site_count_histogram": {
+          "0": 3,
+          "1": 3,
+          "3": 2,
+          "4": 1
+        }
+      },
+      "50": {
+        "cases": 9,
+        "reached": 9,
+        "unreachable": 0,
+        "mean_sites_if_reached": 2.3333333333333335,
+        "site_count_histogram": {
+          "0": 1,
+          "1": 4,
+          "2": 1,
+          "5": 3
+        }
+      },
+      "55": {
+        "cases": 9,
+        "reached": 6,
+        "unreachable": 3,
+        "mean_sites_if_reached": 2.1666666666666665,
+        "site_count_histogram": {
+          "0": 1,
+          "2": 2,
+          "3": 3
+        }
+      },
+      "60": {
+        "cases": 9,
+        "reached": 3,
+        "unreachable": 6,
+        "mean_sites_if_reached": 2.3333333333333335,
+        "site_count_histogram": {
+          "1": 1,
+          "3": 2
+        }
+      },
+      "65": {
+        "cases": 9,
+        "reached": 3,
+        "unreachable": 6,
+        "mean_sites_if_reached": 3.6666666666666665,
+        "site_count_histogram": {
+          "2": 1,
+          "4": 1,
+          "5": 1
+        }
+      },
+      "70": {
+        "cases": 9,
+        "reached": 1,
+        "unreachable": 8,
+        "mean_sites_if_reached": 4.0,
+        "site_count_histogram": {
+          "4": 1
+        }
+      }
+    },
+    "relative_to_p0_targets_pp": {
+      "5": {
+        "cases": 9,
+        "reached": 9,
+        "unreachable": 0,
+        "mean_sites_if_reached": 1.1111111111111112,
+        "site_count_histogram": {
+          "1": 8,
+          "2": 1
+        }
+      },
+      "10": {
+        "cases": 9,
+        "reached": 8,
+        "unreachable": 1,
+        "mean_sites_if_reached": 2.0,
+        "site_count_histogram": {
+          "1": 2,
+          "2": 5,
+          "4": 1
+        }
+      },
+      "15": {
+        "cases": 9,
+        "reached": 7,
+        "unreachable": 2,
+        "mean_sites_if_reached": 2.857142857142857,
+        "site_count_histogram": {
+          "1": 1,
+          "2": 1,
+          "3": 4,
+          "5": 1
+        }
+      }
+    }
+  },
+  "refined_beam_comparison": [
+    {
+      "region": "amsterdam_west",
+      "p0_count": 10,
+      "available_budgets": [
+        4,
+        5,
+        6
+      ],
+      "greedy_refined_pp": {
+        "4": 56.15120592264241,
+        "5": 56.67451632266703,
+        "6": 57.2465664168116
+      },
+      "beam_refined_pp": {
+        "4": 56.15120592264241,
+        "5": 56.79610903326099,
+        "6": 57.366619979170196
+      },
+      "one_site_saving_intervals": [
+        {
+          "beam_sites": 5,
+          "greedy_sites": 6,
+          "target_interval_pp": [
+            56.67451632266703,
+            56.79610903326099
+          ],
+          "interval_width_pp": 0.12159271059395849
+        }
+      ]
+    },
+    {
+      "region": "barcelona_nw",
+      "p0_count": 10,
+      "available_budgets": [
+        4,
+        5,
+        6
+      ],
+      "greedy_refined_pp": {
+        "4": 47.61291517263438,
+        "5": 51.22721074693197,
+        "6": 53.20522532532027
+      },
+      "beam_refined_pp": {
+        "4": 47.61291517263438,
+        "5": 51.22721074693197,
+        "6": 53.20522532532027
+      },
+      "one_site_saving_intervals": []
+    },
+    {
+      "region": "berlin_east",
+      "p0_count": 10,
+      "available_budgets": [
+        4,
+        5,
+        6
+      ],
+      "greedy_refined_pp": {
+        "4": 70.26152468305152,
+        "5": 70.97755595260062,
+        "6": 71.47531244796285
+      },
+      "beam_refined_pp": {
+        "4": 70.29437841194975,
+        "5": 71.18142909220197,
+        "6": 71.86010612204485
+      },
+      "one_site_saving_intervals": [
+        {
+          "beam_sites": 4,
+          "greedy_sites": 5,
+          "target_interval_pp": [
+            70.26152468305152,
+            70.29437841194975
+          ],
+          "interval_width_pp": 0.03285372889823179
+        },
+        {
+          "beam_sites": 5,
+          "greedy_sites": 6,
+          "target_interval_pp": [
+            70.97755595260062,
+            71.18142909220197
+          ],
+          "interval_width_pp": 0.2038731396013418
+        }
+      ]
+    }
+  ],
+  "method_note": "Greedy diagnostic prefixes have no final frequency refinement. Beam comparisons use separate K runs, each with two frequency refinement passes. Do not compare their coverage levels directly."
+}

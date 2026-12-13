@@ -1,0 +1,34 @@
+{
+  "checkpoint": "outputs\\three_sector_dataset\\baseline\\three_sector_baseline\\best.pt",
+  "checkpoint_epoch": 50,
+  "split": "D:\\4-code\\Python Project\\results_on_autodl\\site_planning\\outputs\\site_planning\\v4_radiomap_split.json",
+  "validity_mode": "ray_hit",
+  "observation_mode": "zero",
+  "rss_range_dbm": [
+    -160.0,
+    -30.0
+  ],
+  "regions": {
+    "amsterdam_west": {
+      "sites": 48,
+      "sector_maps": 144,
+      "valid_cells": 1856831,
+      "rmse_normalized": 0.06843161240426571,
+      "rmse_dbm": 8.896109612554541
+    },
+    "barcelona_nw": {
+      "sites": 48,
+      "sector_maps": 144,
+      "valid_cells": 744710,
+      "rmse_normalized": 0.07952613469212735,
+      "rmse_dbm": 10.338397509976556
+    },
+    "berlin_east": {
+      "sites": 48,
+      "sector_maps": 144,
+      "valid_cells": 3142581,
+      "rmse_normalized": 0.07268038747185777,
+      "rmse_dbm": 9.44845037134151
+    }
+  }
+}
